@@ -1,0 +1,1 @@
+document.querySelectorAll('.btn').forEach(b=>{const l=b.classList.contains('line');b.innerHTML='<i aria-hidden="true"><svg viewBox="0 0 24 24">'+(l?'<path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/>':'<path d="M5 12h14M13 6l6 6-6 6"/>')+'</svg></i><span>'+b.textContent+'</span>'});

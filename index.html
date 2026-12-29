@@ -1,127 +1,512 @@
-<!DOCTYPE html>
-<html lang="en-IN">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dr. Bhavna Arora Clinic, Amritsar (sample)</title>
-<meta name="description" content="Sample website for Dr. Bhavna Arora's clinic in Ranjit Avenue, Amritsar.">
-<meta name="robots" content="noindex">
-<meta name="theme-color" content="#0b3a2c">
-<meta property="og:title" content="Dr. Bhavna Arora Clinic, website sample">
-<meta property="og:description" content="Good health looks like this. A sample website, not the official one.">
-<meta property="og:image" content="https://arace-x.github.io/dr-bhavna-arora/preview.jpg">
-<link rel="stylesheet" href="fonts.css">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<p class="sample">Sample for Dr. Bhavna Arora. Not the official website.</p>
-<header id="head">
-  <a class="brand" href="#top">Dr. Bhavna Arora</a>
-  <nav id="nav" aria-label="Main"><a href="#care">Care</a><a href="#reading">Your reading</a><a href="#doctor">Doctor</a><a href="#clinic">Clinic</a><a href="#patients">Reviews</a><a href="#visit">Visit</a></nav>
-  <a class="btn" href="#book">Book a visit</a>
-  <button class="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><i></i><i></i></button>
-</header>
+<!DOCTYPE html><html lang="en-IN"><head><meta charset="utf-8"><title>Dr. Bhavna Arora, family clinic in Amritsar (sample)</title><meta name="description" content="Sample website for Dr. Bhavna Arora's family clinic in Ranjit Avenue, Amritsar."><meta name="robots" content="noindex"><meta name="theme-color" content="#0f1f4d"><meta property="og:title" content="Dr. Bhavna Arora, website sample"><meta property="og:description" content="Listened to. Looked after. A sample website, not the official one."><meta property="og:type" content="website"><meta property="og:url" content="https://arace-x.github.io/dr-bhavna-arora/"><meta property="og:image" content="https://arace-x.github.io/dr-bhavna-arora/preview-v3.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preload" as="image" href="photos/cut.webp" fetchpriority="high"><style>@font-face{font-family:Onest;src:url(fonts/onest.woff2) format('woff2');font-weight:300 700}
+*{box-sizing:border-box;min-width:0;margin:0}
+html,body{height:100%}html{scrollbar-width:none}
+body{--ink:#1d4fe0;color-scheme:light;font:17px/1.5 Onest,system-ui,sans-serif;color:var(--ink);overflow-x:clip;display:flex;flex-direction:column;-webkit-font-smoothing:antialiased}
+.sample{background:#0f1f4d;color:#e9e2f4;text-align:center;font-size:13px;padding:6px 16px}
+header{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:20px 56px;position:relative;z-index:5}
+header b{font-weight:600;font-size:19px;letter-spacing:-.02em}
+nav{display:flex;gap:32px;font-size:15px}
+a{color:inherit;text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:99px;font-weight:550;font-size:16px;background:var(--ink);color:#fff;border:1.5px solid var(--ink);white-space:nowrap}
+.btn.line{background:none;color:inherit;border-color:currentColor}
+header .btn{min-height:42px;padding:0 20px;font-size:15px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+h1{font-weight:550;letter-spacing:-.045em;line-height:1;text-wrap:balance}
+main{flex:1;display:flex;flex-direction:column;position:relative}
+.star{color:#1d4fe0}
+#toast{position:fixed;left:50%;bottom:20px;transform:translate(-50%,90px);background:#fff;color:#1d4fe0;padding:12px 20px;border-radius:99px;box-shadow:0 8px 30px #0004;font-size:15px;white-space:nowrap;transition:transform .35s;z-index:9}
+#toast.on{transform:translate(-50%,0)}
+@keyframes up{from{opacity:0;transform:translateY(34px)}}
+@keyframes left{from{opacity:0;transform:translateX(120px)}}
+@keyframes right{from{opacity:0;transform:translateX(-120px)}}
+@keyframes grow{from{opacity:0;transform:scale(.86)}}
+@media(max-width:760px){
+ header{padding:12px 20px}nav,header .btn{display:none}
+ .cta{display:grid;grid-template-columns:1fr 1fr;gap:10px}.btn{padding:0 10px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+body{--bg:#ffffff;--sc:linear-gradient(#dbe8ffe6,#dbe8ffa6 55%,#dbe8ff80),url(photos/room.webp) 50% 40%/cover;--disc:none;--ring:#0000;--t:#1d4fe0}
+main{--x:0;--y:0;overflow:hidden;background:var(--bg)}
+header{position:absolute;left:0;right:0;top:32px}body{color:var(--t)}
+.sc{position:absolute;inset:-20px;background:var(--sc);transform:translate(calc(var(--x)*-8px),calc(var(--y)*-5px))}
+.stage{container-type:size;position:relative;flex:1;min-height:420px;margin-top:82px}
+h1{position:absolute;left:0;right:0;top:9%;display:grid;grid-template-columns:1fr 36cqh 1fr;font-size:clamp(40px,5.7vw,80px)}
+h1 span:first-child{text-align:right;animation:left 1s .1s cubic-bezier(.2,.8,.2,1) both}h1 span:last-child{animation:right 1s .1s cubic-bezier(.2,.8,.2,1) both}
+.dr{position:absolute;left:50%;bottom:-4px;height:100%;translate:-47.1% 0;transform:translate(calc(var(--x)*12px),calc(var(--y)*4px));transition:transform .3s ease-out}
+.dr img{height:100%;width:auto;max-width:none;display:block;animation:up 1s cubic-bezier(.2,.8,.2,1) both}
+.b{position:relative;background:#ffffff;color:#1d4fe0;padding:8px 56px 30px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.b:before{content:"";position:absolute;left:-15%;right:-15%;top:-38px;height:120px;border-radius:50%;background:#ffffff}
+.b>*{position:relative}.b p{max-width:46ch;font-size:18px}.b .btn{background:#1d4fe0;border-color:#1d4fe0;color:#fff}.b .btn.line{background:none;color:#1d4fe0}
+@media(max-width:760px){header{top:32px}.stage{margin-top:64px;flex:1;min-height:430px}h1{top:6px;grid-template-columns:1fr;font-size:50px;line-height:1.02}h1 span:first-child,h1 span:last-child{text-align:center}
+.dr{height:auto;width:432px;max-width:none}.dr img{width:100%;height:auto}
+.b{display:grid;gap:14px;text-align:center;padding:4px 20px 22px}.b p{font-size:17px}.b:before{top:-22px;height:70px}}@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+.btn{position:relative;isolation:isolate;overflow:hidden;cursor:pointer;transition:color .35s,background .35s,box-shadow .25s,transform .2s}
+.btn i{position:absolute;display:grid;place-items:center;z-index:-1}.btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.btn:active{transform:scale(.97)}
 
-<main id="top">
-<section class="hero">
-  <picture><source media="(max-width: 1000px)" srcset="photos/joy-s.webp"><img src="photos/joy.webp" alt="A mother hugging her laughing daughter" width="1900" height="1197" fetchpriority="high"></picture>
-  <div class="words">
-    <h1><span>Good health</span> <span>looks like</span> <span>this.</span></h1>
-    <p>Everyday care for the whole family, at Dr. Bhavna Arora’s clinic in Ranjit Avenue, Amritsar.</p>
-    <div class="cta"><a class="btn big" href="#book">Book a visit</a><a class="btn big ghost" data-contact="tel">Call the clinic</a></div>
-  </div>
-  <a class="rate" href="#patients"><b>4.9</b><span><i aria-hidden="true">★★★★★</i>329 Google reviews</span></a>
-</section>
+.s1 .btn{height:52px;padding:0 24px 0 60px}
+.s1 .btn i{left:4px;top:4px;bottom:4px;width:41px;border-radius:99px;background:#cfe0ff;color:#1d4fe0;transition:width .45s cubic-bezier(.3,.8,.2,1);justify-content:start;padding-left:11.5px}
+.s1 .btn.line i{background:#1d4fe0;color:#fff}
+.s1 header .btn{height:44px;padding:0 18px 0 50px}.s1 header .btn i{width:33px;padding-left:7.5px}
+@keyframes spin{to{--a:360deg}}
+@media(hover:hover){
+.s1 .btn:hover i{width:calc(100% - 8px)}.s1 .btn:hover{color:#1d4fe0}.s1 .btn.line:hover{color:#fff}}
+@media(max-width:760px){.hero .cta .btn{padding:0 8px;font-size:15.5px}
+.s1.hero .cta .btn{padding:0 0 0 51px;justify-content:start;height:50px;font-size:15px}.s1.hero .cta .btn i{width:39px;padding-left:10.5px}}
+@media(prefers-reduced-motion:reduce){.btn i{animation:none!important;transition:none!important}}
+.rate{color:#1d4fe0;width:236px;line-height:1.25}
+.rate b{display:block;font-size:64px;font-weight:550;letter-spacing:-.05em;line-height:1}
+.rate .st{display:block;width:max-content;font-size:23px;letter-spacing:2px;line-height:1;background:linear-gradient(90deg,var(--s) 97%,#1d4fe033 97%);-webkit-background-clip:text;background-clip:text;color:transparent;margin:8px 0 7px}
+.rate small{font-size:16px;font-weight:500;display:block}
+.r2 .rate{--s:#eda50b;padding:22px 20px;border-radius:22px;background:#fff;text-align:center;box-shadow:0 20px 44px #1d4fe02e}
+.r2 .rate .st{margin:0 auto 10px;font-size:27px}.r2 .rate b{font-size:46px}.r2 .rate small{margin-top:6px}
+@keyframes go{to{offset-distance:100%}}
+@media(min-width:761px){.hero .b .rate{position:absolute;right:56px;bottom:calc(100% + 56px);animation:up .9s .5s cubic-bezier(.2,.8,.2,1) both}}
+@media(max-width:760px){.hero .b .rate{width:auto;justify-self:center;margin-top:-52px;padding:11px 20px;border:0;border-radius:20px;display:grid;grid-template-columns:auto auto;column-gap:14px;align-items:center;text-align:left;animation:up .9s .5s both}
+.hero .rate b{font-size:42px!important;grid-row:1/3}.hero .rate .st{font-size:18px!important;margin:0;align-self:end}.hero .rate small{font-size:15px;margin:3px 0 0!important;align-self:start}}
+@media(prefers-reduced-motion:reduce){.rate,.rate:after{animation:none!important}}
+body,.b,.rate{color:#0f1f4d}h1{color:#0f1f4d}.sample{color:#fff}.sc{filter:brightness(1.05) saturate(1.15)}header{color:#0f1f4d;gap:18px}header b{white-space:nowrap}nav{gap:0}nav a{white-space:nowrap;position:relative;z-index:1}
+button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px solid #0f1f4d;outline-offset:3px}
 
-<section class="say">
-  <p id="say">Bring your reports, your worries <img src="photos/c-lounge.webp" alt="" width="1000" height="1280" loading="lazy"> and your mother too. Patients say Dr. Arora listens patiently, <img src="photos/doctor.webp" alt="" width="720" height="840" loading="lazy"> explains things clearly and treats them like family. <span lang="pa">ਪਰਿਵਾਰ ਵਾਂਗ।</span></p>
-</section>
+.ic{display:flex;background:#fff;border-radius:99px;box-shadow:0 10px 30px #0f1f4d1c;padding:5px}
+.ic a{display:flex;align-items:center;gap:8px;padding:8px 16px;border-radius:99px;font-size:15px;transition:background .25s}
+.ic svg{width:20px;height:20px;fill:none;stroke:#1d4fe0;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}.ic .p{display:none}
+@media(hover:hover){.ic a:hover{background:#dbe8ff}}
+@media(max-width:1000px){header{padding:20px 28px}.m4 .ic svg{display:none}.m4 .ic a{padding:8px 12px}}
+@media(max-width:760px){header{padding:9px 20px}
+.m4 .ic{position:fixed;left:12px;right:12px;bottom:12px;border-radius:26px;justify-content:space-between;padding:7px 6px;box-shadow:0 10px 34px #0f1f4d40;z-index:8}.m4 .ic .p{display:flex}
+.m4 .ic a{flex:1;flex-direction:column;gap:3px;padding:6px 0;font-size:14px;line-height:1.2;border-radius:18px}.m4 .ic svg{display:block;width:23px;height:23px}
+.m4 .ic .k{background:#1d4fe0;color:#fff;order:0}.m4 .ic .k svg{stroke:#fff}.m4 .ic .v{display:none}
+.m4 .b{padding-bottom:104px}.m4 .b .cta{display:none}.m4 header{height:64px}.m4 #toast{bottom:92px}}
+#toast{visibility:hidden}#toast.on{visibility:visible}@media(max-width:760px) and (max-height:740px){.hero h1{font-size:40px}.hero .stage{min-height:352px}.hero .dr{width:304px}.hero .b{gap:10px}}
+@media(min-width:761px) and (max-width:1000px) and (orientation:portrait){.hero h1{grid-template-columns:1fr;top:3%;font-size:84px;line-height:1.02}.hero h1 span{text-align:center!important}.hero .dr{height:auto;width:90%}.hero .dr img{width:100%;height:auto}}
+h1 u{display:inline-block;text-decoration:none}
+.hero h1 span:first-child,.hero h1 span:last-child,.hero .dr img,.hero .b .rate{animation:none}
+@keyframes hold{from,to{visibility:visible}}@keyframes fadeup{from{opacity:0;transform:translateY(26px)}}@keyframes pop{from{opacity:0;transform:scale(.8)}}
+@keyframes foc{from{opacity:0;filter:blur(18px);transform:translateY(18px)}}@keyframes foc2{from{opacity:0;filter:blur(22px);transform:scale(1.04)}}
+.hero h1 u{animation:foc .9s calc(.25s + var(--w)*.16s) cubic-bezier(.2,.7,.2,1) both}.hero .dr img{animation:foc2 1.1s cubic-bezier(.2,.7,.2,1) both;transform-origin:50% 100%}
+.hero .b .rate{animation:fadeup .7s 1s cubic-bezier(.2,.8,.2,1) both}@media(prefers-reduced-motion:reduce){.hero *{animation:none!important}}@media(min-width:761px) and (max-height:520px){header{padding-top:9px;padding-bottom:9px}.stage{margin-top:66px;min-height:236px}.b{padding-bottom:14px}.hero .b .rate{width:176px;padding:12px;bottom:calc(100% + 20px)}.hero .b .rate b{font-size:32px}.hero .rate .st{font-size:20px;margin-bottom:4px}.hero .rate small{font-size:14px;margin-top:2px}}@font-face{font-family:Anek;src:url(fonts/anek.woff2) format('woff2');font-weight:400 600;font-display:swap}
+html,body{height:auto}html{scroll-behavior:smooth}body{display:block}#top{height:100svh;display:flex;flex-direction:column;position:relative}
+#care{min-height:100svh;padding:56px;display:flex;flex-direction:column;justify-content:center;background:#fff;scroll-margin-top:0}
+#care h2{font-size:clamp(38px,4.6vw,60px);font-weight:550;letter-spacing:-.045em;line-height:1.02}#care [lang=pa]{font-family:Anek,Onest,sans-serif;font-weight:500}
+#care button{background:none;border:0}#care svg{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}#care .r.off button:after{animation-play-state:paused!important}
+@media(max-width:760px){#care{padding:28px 20px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#care *,#care *:after{animation:none!important;transition:none!important}}
+#care{gap:26px;padding-block:44px}
+#care .top{display:flex;justify-content:space-between;align-items:end;gap:20px}
+#care .ar{display:flex;gap:10px}
+#care .ar{flex:none}
+#care .ar button{flex:none;width:52px;height:52px;border-radius:50%;background:#cfe0ff;color:#1d4fe0;display:grid;place-items:center;transition:background .25s,opacity .25s}
+#care .ar svg{width:22px;stroke-width:2}
+#care .ar button:disabled{opacity:.4;cursor:default}
+#care .r{display:flex;gap:12px;height:430px;touch-action:pan-y}
+#care .r button{position:relative;overflow:hidden;border-radius:28px;background:#dbe8ff;flex:0 0 var(--w);transition:flex-basis .7s cubic-bezier(.3,.8,.2,1);padding:0}
+#care .r button[aria-pressed=true]{flex:1 1 0;cursor:default}
+#care .r img{position:absolute;left:50%;top:0;height:100%;width:760px;object-fit:cover;transform:translateX(-50%)}
+#care .c{display:flex;justify-content:space-between;align-items:center;gap:30px}
+#care .c>div{min-height:98px}
+#care .c h3{font-size:32px;font-weight:600;letter-spacing:-.04em;line-height:1.1}
+#care .c h3 span{color:#1d4fe0;font-size:.72em;margin-left:10px;letter-spacing:0}
+#care .c p{margin-top:6px;max-width:60ch}
+@keyframes in{from{opacity:0;transform:translateY(12px)}}#care .c>div>*{animation:in .5s both}
+@media(max-width:760px){#care{gap:18px;padding-block:28px;justify-content:start}
+#care .r{height:clamp(250px,46vh,400px);gap:6px;margin-right:-20px}
+#care .r button{border-radius:20px}
+#care .r img{width:320px}
+#care .ar button{width:48px;height:48px}
+#care .top{align-items:center}
+#care .top h2{font-size:min(33px,8.1vw)}
+#care .c{display:grid;gap:16px;justify-items:start}
+#care .c>div{min-height:150px}
+#care .c h3 span{display:block;margin:2px 0 0}
+}#care .top h2{text-wrap:balance}
+#care .pa{display:block;font-size:.56em;letter-spacing:0;line-height:1.2;color:#1d4fe0;margin-top:8px}
+@media(max-width:760px){#care .pa{font-size:.7em;margin-top:9px}
+#care .top{gap:12px}
+}#care .r button:after{content:"";position:absolute;left:18px;right:18px;bottom:16px;height:4px;border-radius:9px;background:#fff;transform-origin:0 0;transform:scaleX(0);opacity:0}
+#care .r.run button[aria-pressed=true]:after{opacity:1;animation:bar 5s linear both}
+#care .r.hold button:after{animation-play-state:paused!important}
+@keyframes bar{to{transform:scaleX(1)}}@media(max-width:760px){#care #a{display:none}
+}#care{padding-block:34px}#care #bk{flex:none}@media(max-width:760px){#care{min-height:0;padding:26px 20px 116px}#care .r{height:clamp(240px,37svh,400px)}#care .c>div{min-height:136px}}@media(min-width:761px) and (max-width:1000px){#care{min-height:0;padding:56px 28px}#care .r img{width:560px}}@media(min-width:761px) and (max-height:620px){#care .r{height:300px}}#read{background:#fff;font-size:18px;line-height:1.5}#read h2{font-weight:550;letter-spacing:-.045em;line-height:1.04}#read [lang=pa]{font-family:Anek,Onest,sans-serif;font-weight:500}#read button{background:none;border:0;font:inherit;color:inherit;cursor:pointer}#read p,#read h3{margin:0}
+#read{position:relative;padding:44px 56px}
+#read h2{text-wrap:balance}
+#read canvas{display:block;opacity:0;transition:opacity 1s}
+#read canvas.on{opacity:1}
+#read .pk{display:inline-flex;gap:4px;padding:5px;border-radius:99px;background:#e6eeff;align-self:start}
+#read .pk button{min-height:44px;padding:0 22px;border-radius:99px;font-weight:550;transition:background .25s,color .25s}
+#read .pk button[aria-pressed=true]{background:#1d4fe0;color:#fff}
+#read .num{display:flex;align-items:baseline;gap:10px;font-size:18px}
+#read .num output{font-size:84px;font-weight:550;letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums}
+#read .tr{position:relative;height:48px}
+#read #rd-bar{position:absolute;inset:18px 0;display:flex;gap:3px}
+#read #rd-bar i{border-radius:9px}
+#read #rd-r{position:absolute;inset:0;width:100%;height:48px;margin:0;appearance:none;background:none;cursor:grab;touch-action:pan-y}
+#read #rd-r::-webkit-slider-thumb{appearance:none;width:36px;height:36px;border-radius:50%;background:#fff;border:9px solid #1d4fe0;box-shadow:0 4px 14px #0f1f4d50}
+#read #rd-r::-moz-range-thumb{box-sizing:border-box;width:36px;height:36px;border-radius:50%;background:#fff;border:9px solid #1d4fe0;box-shadow:0 4px 14px #0f1f4d50}
+#read .zn{display:flex;align-items:center;gap:10px;font-size:26px;font-weight:600;letter-spacing:-.03em;line-height:1.2}
+#read .zn:before{content:"";width:16px;height:16px;border-radius:50%;background:var(--z);flex:none}
+#read #rd-zt{margin-top:6px;min-height:78px}
+#read .fine{font-size:15px;line-height:1.45;color:#4a5679}
+#read #rd-see{font-weight:500}
+@media(max-width:760px){#read{padding:26px 20px}
+#read h2{font-size:33px}
+#read .num output{font-size:64px}
+#read #rd-zt{min-height:104px}
+#read .pk{align-self:stretch}
+#read .pk button{flex:1;padding:0;text-align:center}
+#read .zn{font-size:23px}
+}#read{min-height:100vh;display:grid;grid-template-columns:600px 1fr;gap:64px;align-items:center}
+#read .dial{position:relative;aspect-ratio:1;width:100%;container-type:inline-size}
+#read .dial canvas{position:absolute;inset:11%;width:78%;height:78%;border-radius:50%}
+#read #rd-ring{position:absolute;inset:0;width:100%;height:100%}
+#read #rd-ring line{stroke:#cfdcf7;stroke-width:3.4;transition:stroke .2s}
+#read #rd-ring line.f{stroke:#1d4fe0}
+#read .dial .num{position:absolute;left:50%;bottom:0;transform:translateX(-50%);background:#fff;border-radius:28px;padding:12px 26px;box-shadow:0 14px 40px #0f1f4d2e;white-space:nowrap}
+#read .dial .num output{font-size:72px}
+#read .tx{display:grid;gap:18px}
+#read .tx .pk{justify-self:start}
+#read .btn{justify-self:start}
+#read h2{font-size:50px}
+@media(max-width:760px){#read{min-height:0;grid-template-columns:1fr;gap:12px;padding-top:24px}
+#read .tx{display:contents}
+#read .tx .pk{justify-self:stretch}
+#read .dial .num{font-size:15px;gap:7px}
+#read h2{order:-2;font-size:31px}
+#read .pk{order:-1}
+#read .dial{width:min(100%,36vh);min-width:270px;justify-self:center}
+#read .dial .num{padding:8px 20px;border-radius:22px}
+#read .dial .num output{font-size:48px}
+#read #rd-see{display:none}
+}@media(min-width:761px) and (max-width:1100px){#read{grid-template-columns:1fr 1fr;gap:32px;padding:44px 28px}
+#read h2{font-size:38px}
+}#read .pa{display:block;font-size:.56em;letter-spacing:0;line-height:1.2;color:#1d4fe0;margin-top:9px}
+@media(max-width:760px){#read .pa{font-size:.7em}
+}#read.demo .zn:after{content:"Example";font-size:15px;font-weight:550;letter-spacing:0;background:#cfe0ff;color:#0f1f4d;border-radius:99px;padding:4px 12px}
+#read{min-height:100svh}@media(max-width:760px){#read{min-height:0;padding-bottom:116px}}@media(min-width:761px) and (max-width:1100px){#read{min-height:0;padding-block:64px}}@media(min-width:761px) and (max-height:620px){#read{grid-template-columns:320px 1fr}}@media(min-width:1101px) and (max-height:700px){#read{grid-template-columns:480px 1fr}}#doctor{font-size:17px;line-height:1.5}#doctor h2,#doctor h3,#doctor p,#doctor figure,#doctor dl,#doctor dd{margin:0}#doctor h2{font-weight:550;letter-spacing:-.045em;line-height:1.04}#doctor [lang=pa]{font-family:Anek,Onest,sans-serif;font-weight:500}
+#doctor img{display:block;width:100%;height:100%;object-fit:cover}
+#doctor h2{text-wrap:balance}
+#doctor .pa{display:block;font-size:.56em;letter-spacing:0;line-height:1.2;color:#1d4fe0;margin-top:9px}
+#doctor small{display:block;font-size:15px;line-height:1.35}
+#doctor dl,#doctor dd{margin:0}
+#doctor .btn{align-self:start;justify-self:start}
+#doctor{background:#1d4fe0;color:#fff;display:grid;grid-template-columns:1fr 440px;gap:60px;align-items:center;padding:0 90px 0 56px;overflow:hidden;min-height:max(100vh,700px)}
+#doctor .pa{color:#cfe0ff}
+#doctor h2{font-size:clamp(44px,5.6vw,76px)}
+#doctor .t{display:grid;gap:24px}
+#doctor .t p{font-size:20px;max-width:38ch}
+#doctor .btn{background:#fff;color:#1d4fe0}
+#doctor .sw{align-self:start;transform-origin:50% -40px;animation:sw 3.6s cubic-bezier(.3,.1,.3,1) both;perspective:1100px;justify-self:center;width:350px}
+@keyframes sw{0%{transform:rotate(13deg)}22%{transform:rotate(-8deg)}44%{transform:rotate(5deg)}64%{transform:rotate(-2.600deg)}82%{transform:rotate(1deg)}100%{transform:none}}
+#doctor .ln{width:26px;height:96px;margin:0 auto -14px;background:#0f1f4d;position:relative}
+#doctor .cl{width:62px;height:26px;border-radius:9px;background:#cfe0ff;margin:0 auto -13px;position:relative;z-index:1}
+#doctor .id{background:#fff;color:#0f1f4d;border-radius:30px;padding:26px 16px 20px;box-shadow:0 30px 70px #0b1a4a80;transform:rotateY(calc(var(--x,0)*14deg)) rotateX(calc(var(--y,0)*-10deg));transition:transform .25s ease-out}
+#doctor .id figure{height:290px;border-radius:20px;overflow:hidden}
+#doctor .id img{object-position:50% 16%}
+#doctor .id h3{font-size:25px;font-weight:600;letter-spacing:-.035em;margin:14px 6px 8px}
+#doctor .id dl{margin:0 6px}
+#doctor .id dl div{display:flex;justify-content:space-between;gap:14px;padding:7px 0;border-top:1.5px solid #dbe6fb;font-size:15px;line-height:1.35}
+#doctor .id dd{font-weight:550;text-align:right}
+#doctor .id small{font-weight:400;font-size:14px}
+@media(max-width:1000px){#doctor{grid-template-columns:1fr 350px;gap:28px;padding:0 28px}
+#doctor h2{font-size:46px}
+}
+@media(max-width:760px){#doctor{grid-template-columns:1fr;gap:26px;padding:0 20px 32px;min-height:0}
+#doctor .sw{order:-1;width:min(320px,100%)}
+#doctor .ln{height:44px}
+#doctor .id figure{height:250px}
+#doctor h2{font-size:38px}
+#doctor .t{gap:14px;position:relative;z-index:1}
+#doctor .id{box-shadow:0 14px 34px #0b1a4a66}
+#doctor .t p{font-size:17px}
+}
+#doctor .id img{object-position:50% 12%}
+#doctor{min-height:max(100svh,700px)}@media(max-width:760px){#read{padding-bottom:44px}#doctor{min-height:0;padding-bottom:116px}}@media(min-width:761px) and (max-width:1000px){#doctor{min-height:760px}}#reviews{display:flex;flex-direction:column;justify-content:center;min-height:100svh;background:#fff;color:#0f1f4d;font-size:17px;line-height:1.5}#reviews h2,#reviews p,#reviews ul{margin:0}#reviews h2{font-size:clamp(38px,4.6vw,60px);font-weight:550;letter-spacing:-.045em;line-height:1.02}#reviews button{font:inherit;font-weight:550;font-size:16px;background:none;cursor:pointer}#reviews [lang=pa]{font-family:Anek,Onest,sans-serif;font-weight:500}
+#reviews h2{text-wrap:balance}
+#reviews .rv-st{width:132px;fill:#f5a80b;stroke:none;display:block}
+#reviews .rv-fine{font-size:15px;color:#43527a;line-height:1.45}
+#reviews .rv-fine a{color:#1d4fe0;font-weight:550}
+#reviews .n{font-weight:550;letter-spacing:-.06em;line-height:.85}
+#reviews .rv-ct{min-height:44px;padding:0 20px;border-radius:99px;border:1.5px solid #1d4fe0;color:#1d4fe0;font-weight:550;font-size:16px}
+#reviews .rv-ct:hover{background:#1d4fe0;color:#fff}
+#reviews small{font-size:14px}
+#reviews ul{list-style:none;padding:0;margin:0}
+#reviews{padding:52px 0 36px;gap:22px;overflow:hidden}
+#reviews .rv-top{padding:0 56px;display:flex;justify-content:space-between;align-items:end;gap:24px}
+#reviews .rv-sc{display:flex;align-items:center;gap:14px;margin-top:14px;font-weight:550}
+#reviews .rv-film{perspective:1200px;padding:16px 0}
+#reviews .rv-in{transform:rotateX(14deg) rotateY(-9deg) rotateZ(2deg) scale(1.06);display:grid;gap:18px}
+#reviews .rv-lane{display:flex;width:max-content;animation:rvm 60s linear infinite}
+#reviews .rv-back{animation-direction:reverse}
+@keyframes rvm{to{transform:translateX(-25%)}}
+#reviews .rv-lane ul{display:flex;gap:18px;padding-right:18px}
+#reviews li{width:320px;height:190px;border-radius:26px;padding:24px;background:#e6eeff;display:flex;flex-direction:column;justify-content:space-between}
+#reviews li.rv-k{background:#1d4fe0;color:#fff}
+#reviews li.rv-k:nth-child(4n+3){background:#0f1f4d}
+#reviews li b{font-size:72px;font-weight:550;letter-spacing:-.05em;line-height:.9}
+#reviews li .rv-q{font-size:21px;line-height:1.3;font-weight:500;letter-spacing:-.02em}
+#reviews .rv-off .rv-lane{animation-play-state:paused}
+@media(hover:hover){#reviews .rv-film:hover .rv-lane{animation-play-state:paused}
+}
+#reviews .rv-fine{padding:0 56px;max-width:900px}
+@media(max-width:760px){#reviews{padding:36px 0 30px;gap:12px;min-height:0}
+#reviews .rv-top{padding:0 20px;align-items:end}
+#reviews .rv-sc{flex-wrap:wrap;gap:6px 12px}
+#reviews .rv-fine{padding:0 20px}
+#reviews li{width:250px;height:172px;padding:20px;border-radius:22px}
+#reviews li b{font-size:58px}
+#reviews li .rv-q{font-size:18px}
+#reviews .rv-lane{animation-duration:48s}
+}
+#reviews .rv-pa{display:block;font-size:.56em;letter-spacing:0;line-height:1.2;color:#1d4fe0;margin-top:8px}
+#reviews button.rv-ct:hover{background:#1d4fe0;color:#fff}@media(max-width:760px){#doctor{padding-bottom:40px}#reviews{min-height:0;padding-bottom:116px}#reviews h2{font-size:38px}}@media(prefers-reduced-motion:reduce){#reviews .rv-lane{animation:none}#reviews .rv-film{overflow-x:auto}}#videos{display:flex;flex-direction:column;justify-content:center;min-height:100svh;background:#e6eeff;color:#0f1f4d;font-size:17px;line-height:1.5}#videos h2,#videos p{margin:0}#videos h2{font-size:clamp(38px,4.6vw,60px);font-weight:550;letter-spacing:-.045em;line-height:1.02}#videos button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}#videos button.vd-ar{border:1.5px solid currentColor}#videos button.vd-ar:hover{background:#1d4fe0;color:#fff}#videos svg{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}#videos [lang=pa]{font-family:Anek,Onest,sans-serif;font-weight:500}
+#videos .vd-c{position:relative;overflow:hidden;background:#0f1f4d;color:#fff;border-radius:26px;display:block}
+#videos .vd-c img,#videos .vd-c iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+#videos .vd-c:after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(#0f1f4d00,#0f1f4de6);pointer-events:none}
+#videos .vd-c.vd-on:after{display:none}
+#videos .vd-pl{position:absolute;z-index:1;width:76px;height:76px;border-radius:50%;background:#fff;color:#1d4fe0;display:grid;place-items:center;transition:transform .25s}
+#videos .vd-pl svg{width:34px;fill:currentColor;stroke:none;margin-left:3px}
+#videos .vd-c:hover .vd-pl{transform:scale(1.08)}
+#videos .vd-t{position:absolute;z-index:1;left:22px;right:22px;bottom:20px;font-size:24px;font-weight:550;letter-spacing:-.03em;line-height:1.1}
+#videos .vd-t small{display:block;font-size:15px;letter-spacing:0;font-weight:450;margin-top:6px}
+#videos .vd-more{color:inherit;font-weight:550;display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}
+#videos .vd-ar{width:50px;height:50px;border-radius:50%;border:1.5px solid currentColor;display:grid;place-items:center;flex:none}
+#videos .vd-lead{font-size:18px;line-height:1.45}
+#videos .vd-no{position:absolute;inset:0;z-index:2;background:#0f1f4d;display:grid;place-content:center;justify-items:center;gap:14px;text-align:center;padding:24px;font-size:17px}
+#videos .vd-no a{background:#fff;color:#1d4fe0;font-weight:550;border-radius:99px;padding:11px 20px;text-decoration:none}
+#videos .vd-b{position:absolute;inset:0;width:100%;height:100%;z-index:1}
+#videos .vd-c:after{display:none}
+#videos .vd-b:after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(#0f1f4d00,#0f1f4de6);z-index:1}
+#videos .vd-b .vd-pl,#videos .vd-b .vd-t{z-index:2}
+#videos{padding:40px 0 32px;gap:20px;overflow:hidden;align-items:center;text-align:center}
+#videos .vd-lead{margin-top:10px}
+#videos .vd-flow{position:relative;width:100%;height:min(480px,58vh);perspective:1300px;touch-action:pan-y;user-select:none}
+#videos .vd-flow .vd-c{position:absolute;left:50%;top:0;height:100%;aspect-ratio:9/16;border-radius:28px;box-shadow:0 26px 60px #0f1f4d40;transition:transform .6s cubic-bezier(.2,.8,.2,1),opacity .4s;transform:translateX(-50%) translateX(calc(var(--vdo)*78%)) translateZ(calc(var(--vda)*-170px)) rotateY(calc(var(--vds)*-38deg))}
+#videos .vd-flow .vd-pl{left:50%;top:62%;margin:-38px;opacity:0}
+#videos .vd-flow .vd-t{opacity:0;transition:opacity .3s;text-align:left}
+#videos .vd-flow .vd-cur .vd-pl,#videos .vd-flow .vd-cur .vd-t{opacity:1}
+#videos .vd-nav{display:flex;gap:16px;align-items:center;color:#1d4fe0}
+#videos .vd-ar:hover{background:#1d4fe0;color:#fff}
+@media(max-width:760px){#videos{padding:30px 0;min-height:0;gap:16px}
+#videos .vd-head{padding:0 20px;text-align:left;justify-self:start;width:100%}
+#videos .vd-flow{height:430px}
+#videos .vd-more{font-size:16px}
+#videos .vd-nav{gap:12px}
+}
+#videos .vd-pa{display:block;font-size:.56em;letter-spacing:0;line-height:1.2;color:#1d4fe0;margin-top:8px}
+@media(max-width:760px){#reviews{padding-bottom:40px}#videos{min-height:0;padding-bottom:116px}#videos .vd-flow{height:clamp(320px,47svh,430px)}#videos .vd-flow .vd-pl{width:60px;height:60px;margin:-30px;top:52%}#videos h2{font-size:38px}}@media(max-height:500px){#videos .vd-flow{height:300px}}@media(prefers-reduced-motion:reduce){#videos *{transition:none}}#book *{box-sizing:border-box;min-width:0;margin:0}
+#book html{scrollbar-width:none}
+#book button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-align:left}
+#book :focus-visible{outline:3px solid #0f1f4d;outline-offset:3px}
+#book{min-height:100vh;padding:56px;display:flex;flex-direction:column;justify-content:center}
+#book h2{font-size:clamp(38px,4.6vw,60px);font-weight:550;letter-spacing:-.045em;line-height:1.02}
+#book [lang=pa]{font-family:Anek,Onest,sans-serif;font-weight:500}
+#book .btn{display:inline-flex;align-items:center;gap:12px;height:48px;padding:0 22px 0 5px;border-radius:99px;background:#1d4fe0;color:#fff;font-weight:550;font-size:16px;white-space:nowrap;transition:transform .2s}
+#book .btn:active{transform:scale(.97)}
+#book .btn i{width:38px;height:38px;border-radius:50%;background:#cfe0ff;color:#1d4fe0;display:grid;place-items:center}
+#book svg{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+#book .btn svg{width:18px;stroke-width:2}
+#book #toast{position:fixed;left:50%;bottom:20px;transform:translate(-50%,80px);visibility:hidden;background:#0f1f4d;color:#fff;padding:12px 20px;border-radius:99px;font-size:15px;white-space:nowrap;transition:transform .35s;z-index:9}
+#book #toast.on{visibility:visible;transform:translate(-50%,0)}
+@media(max-width:760px){#book{padding:28px 20px}
+#book h2{font-size:38px}
+}
+@media(prefers-reduced-motion:reduce){#book *,#book *:before,#book *:after{animation:none!important;transition:none!important}
+}
+#book .bk-lead{font-size:18px;line-height:1.45;max-width:44ch}
+#book .bk-q{font-size:17px;font-weight:550;border:0;padding:0}
+#book fieldset{border:0;padding:0;margin:0}
+#book legend{padding:0}
+#book .bk-in{font:inherit;font-size:18px;width:100%;height:56px;border-radius:16px;border:1.5px solid #8b98bf;background:#fff;color:#0f1f4d;padding:0 18px}
+#book .bk-in::placeholder{color:#5c6889}
+#book .bk-ch{min-height:52px;padding:0 20px;border-radius:16px;border:1.5px solid #b9c6ea;background:#fff;color:#0f1f4d;font-weight:500;transition:background .2s,border-color .2s,color .2s}
+#book .bk-ch:hover{border-color:#1d4fe0}
+#book .bk-ch[aria-pressed=true]{background:#1d4fe0;border-color:#1d4fe0;color:#fff}
+#book .bk-go{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 28px;border-radius:99px;background:#1d4fe0;color:#fff;font-weight:550;font-size:18px}
+#book .bk-go:active{transform:scale(.98)}
+#book .bk-note{font-size:15px;line-height:1.4;color:#43527a}
+#book .bk-say{font-weight:550;font-size:16px;min-height:24px}
+#book .bk-err{color:#b3261e;font-weight:550;font-size:15px}
+#book .bk-msg{background:#cfe0ff;color:#0f1f4d;border-radius:20px 20px 5px 20px;padding:16px 18px;font-size:17px;line-height:1.45;white-space:pre-line}
+#book{align-items:center;background:#fff}
+#book .bk-w{width:100%;max-width:820px;display:grid;gap:26px}
+#book .bk-bar{display:flex;gap:8px}
+#book .bk-bar i{flex:1;height:6px;border-radius:9px;background:#dbe8ff;overflow:hidden}
+#book .bk-bar i:after{content:"";display:block;height:100%;background:#1d4fe0;border-radius:9px;transform:scaleX(0);transform-origin:0 0;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+#book .bk-bar i.on:after{transform:none}
+#book .bk-top{display:flex;justify-content:space-between;align-items:center;min-height:44px;font-weight:550}
+#book .bk-back{min-height:44px;font-weight:550;text-decoration:underline;text-underline-offset:4px}
+#book .bk-back[hidden]{display:block;visibility:hidden}
+#book .bk-st{min-height:330px;display:grid;gap:22px;align-content:start;animation:bkin .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes bkin{from{opacity:0;transform:translateX(40px)}}
+#book .bk-st h3{font-size:clamp(30px,3.6vw,44px);font-weight:550;letter-spacing:-.04em;line-height:1.08;outline:0}
+#book .bk-g{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+#book .bk-g .bk-ch{min-height:84px;font-size:19px;border-radius:22px;background:#eef3ff;border-color:#eef3ff;line-height:1.25}
+#book .bk-g .bk-ch:hover{border-color:#1d4fe0}
+#book .bk-g .bk-ch[aria-pressed=true]{background:#1d4fe0}
+#book .bk-g small{display:block;font-size:15px;opacity:.85;font-weight:450}
+#book .bk-g.two{grid-template-columns:1fr 1fr}
+#book .bk-g.two .bk-ch{min-height:130px;font-size:26px}
+#book .bk-row{display:flex;gap:12px}
+#book .bk-row .bk-in{height:60px}
+#book .bk-st .bk-msg{justify-self:start;max-width:440px}
+@media(max-width:760px){#book .bk-w{gap:16px}
+#book .bk-g{grid-template-columns:1fr 1fr;gap:10px}
+#book .bk-g .bk-ch{min-height:70px;font-size:17px;padding:0 14px}
+#book .bk-g.two .bk-ch{min-height:110px;font-size:22px}
+#book .bk-g.two small{font-size:15px}
+#book .bk-row{flex-direction:column}
+#book .bk-st{min-height:350px}
+}
+#book .bk-pa{display:block;font-size:.56em;letter-spacing:0;line-height:1.35;color:#1d4fe0;margin-top:8px}
+@media(max-width:760px){#book .bk-w h2{font-size:34px}
+}
+#book{overflow-x:clip;min-height:100svh;background:#fff;color:#0f1f4d;font-size:17px;line-height:1.5}@media(max-width:760px){#videos{padding-bottom:40px}#book{padding-bottom:116px}}#visit *{box-sizing:border-box;min-width:0;margin:0}
+#visit html{scrollbar-width:none}
+#visit button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-align:left}
+#visit :focus-visible{outline:3px solid #0f1f4d;outline-offset:3px}
+#visit{min-height:100vh;padding:56px;display:flex;flex-direction:column;justify-content:center}
+#visit h2{font-size:clamp(38px,4.6vw,60px);font-weight:550;letter-spacing:-.045em;line-height:1.02}
+#visit [lang=pa]{font-family:Anek,Onest,sans-serif;font-weight:500}
+#visit .vs-btn{display:inline-flex;align-items:center;gap:12px;height:48px;padding:0 22px 0 5px;border-radius:99px;background:#1d4fe0;color:#fff;font-weight:550;font-size:16px;white-space:nowrap;transition:transform .2s}
+#visit .vs-btn:active{transform:scale(.97)}
+#visit .vs-btn i{width:38px;height:38px;border-radius:50%;background:#cfe0ff;color:#1d4fe0;display:grid;place-items:center}
+#visit svg{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+#visit .vs-btn svg{width:18px;stroke-width:2}
+#visit #toast{position:fixed;left:50%;bottom:20px;transform:translate(-50%,80px);visibility:hidden;background:#0f1f4d;color:#fff;padding:12px 20px;border-radius:99px;font-size:15px;white-space:nowrap;transition:transform .35s;z-index:9}
+#visit #toast.on{visibility:visible;transform:translate(-50%,0)}
+@media(max-width:760px){#visit{padding:28px 20px}
+#visit h2{font-size:38px}
+}
+@media(prefers-reduced-motion:reduce){#visit *,#visit *:before,#visit *:after{animation:none!important;transition:none!important}
+}
+#visit a{color:inherit}
+#visit .vs-bt{display:flex;flex-wrap:wrap;gap:10px}
+#visit .vs-btn{text-decoration:none;color:#fff;height:52px}
+#visit .vs-btn i{width:42px;height:42px}
+#visit .vs-line{background:#fff;color:#1d4fe0;box-shadow:inset 0 0 0 1.5px #1d4fe0}
+#visit .vs-line i{background:#1d4fe0;color:#fff}
+#visit .vs-say{min-height:22px;font-size:15px;font-weight:550}
+#visit .vs-say:empty{min-height:0}
+#visit .vs-k{font-size:15px;font-weight:550;color:#1d4fe0}
+#visit .vs-v{font-size:21px;font-weight:500;line-height:1.35;letter-spacing:-.015em}
+#visit .vs-n{font-size:15px;color:#43527a}
+#visit .vs-sos{font-size:16px;line-height:1.45}
+#visit .vs-osm{font-size:12px;color:#43527a}
+#visit .vs-map path{fill:none;stroke:#fff;stroke-linejoin:round;stroke-linecap:round}
+#visit .vs-map .m-small{stroke-width:9}
+#visit .vs-map .m-mid{stroke-width:18}
+#visit .vs-map .m-big{stroke-width:24;stroke:#8fb0ff}
+#visit .vs-map .m-park{fill:#b4e3cf;stroke:none}
+#visit .vs-map .m-build{fill:#a9c1fb;stroke:none}
+#visit .vs-map .m-water{stroke:#7fb8ee;stroke-width:12}
+@media(max-width:760px){#visit .vs-bt{gap:8px}
+#visit .vs-btn{font-size:15px;height:48px;gap:8px;padding-right:13px}
+#visit .vs-btn i{width:38px;height:38px}
+}
+@media(max-width:370px){#visit .vs-btn i{display:none}
+#visit .vs-btn{padding:0 18px}
+}
+#visit{background:#e6eeff;position:relative;overflow:hidden;display:grid;grid-template-columns:.8fr 1.2fr;gap:20px;align-items:center;padding-right:0}
+#visit .vs-tx{display:grid;gap:20px;position:relative;z-index:2;max-width:390px}
+#visit .vs-tx>div>p+p{margin-top:4px}
+#visit .vs-sc{position:relative;height:100%;min-height:560px;perspective:1300px}
+#visit .vs-pl{position:absolute;left:54%;top:52%;width:860px;height:860px;margin:-430px;border-radius:50%;background:#c3d5ff;overflow:hidden;transform:rotateX(calc(54deg - var(--my,0)*5deg)) rotateZ(calc(-24deg + var(--mx,0)*7deg));transition:transform .35s ease-out;box-shadow:0 0 0 14px #fff,-14px 26px 0 12px #a9c1fb}
+#visit .vs-map{width:100%;height:100%;display:block}
+#visit .vs-ring{position:absolute;left:50%;top:50%;width:150px;height:150px;margin:-75px;border-radius:50%;background:#1d4fe0;animation:vsr 2.6s ease-out infinite}
+@keyframes vsr{from{transform:scale(.1);opacity:.55}to{transform:none;opacity:0}}
+#visit .vs-pin{position:absolute;left:54%;top:52%;transform:translate(-50%,-100%);animation:vsd .9s cubic-bezier(.3,1.5,.5,1) both;filter:drop-shadow(0 14px 10px #0f1f4d40);display:grid;justify-items:center}
+@keyframes vsd{from{transform:translate(-50%,-190%);opacity:0}}
+#visit .vs-pin b{background:#fff;color:#0f1f4d;font-weight:550;font-size:17px;padding:10px 18px;border-radius:99px;margin-bottom:10px;white-space:nowrap}
+#visit .vs-pin svg{width:62px;fill:#1d4fe0;stroke:#fff;stroke-width:1.2}
+#visit .vs-pin circle{fill:#fff;stroke:none}
+#visit .vs-osm{position:absolute;right:16px;bottom:12px;z-index:2}
+@media(max-width:1000px){#visit{grid-template-columns:1fr;padding:44px 0 40px;gap:8px}
+#visit .vs-tx{padding:0 40px;max-width:640px}
+#visit .vs-sc{min-height:520px;order:-1}
+#visit .vs-pl{width:700px;height:700px;margin:-350px;left:50%;top:50%}
+#visit .vs-pin{left:50%;top:50%}
+}
+@media(max-width:760px){#visit{padding:0 0 34px}
+#visit .vs-tx{padding:0 20px;gap:14px}
+#visit .vs-sc{min-height:330px;height:330px}
+#visit .vs-pl{left:50%;width:430px;height:430px;margin:-215px;top:50%;box-shadow:0 0 0 8px #fff,-6px 14px 0 7px #a9c1fb}
+#visit .vs-pin{top:50%;left:50%}
+#visit .vs-pin svg{width:46px}
+#visit .vs-pin b{font-size:15px;padding:7px 14px;margin-bottom:6px}
+#visit .vs-v{font-size:18px}
+#visit .vs-osm{position:static;padding:0 20px}
+}
+#visit .vs-pa{display:block;font-size:.56em;letter-spacing:0;line-height:1.35;color:#1d4fe0;margin-top:8px}
+#visit .vs-tx h2{font-size:clamp(38px,4.2vw,54px);text-wrap:balance}
+@media(max-width:760px){#visit .vs-tx h2{font-size:34px}
+#visit .vs-pa{margin-top:4px}
+}
+#visit{min-height:100svh;color:#0f1f4d;font-size:17px;line-height:1.5}#visit:not(.vs-in) .vs-pin,#visit:not(.vs-in) .vs-ring{animation-play-state:paused}@media(max-width:760px){#book{padding-bottom:40px}#visit{padding-bottom:100px}}@media(min-width:761px) and (max-width:1000px){#visit .vs-tx{padding-top:36px}}@media(prefers-reduced-motion:reduce){#visit .vs-pin,#visit .vs-ring{animation:none}}
+.ft{position:relative;overflow:hidden;font-size:16px;line-height:1.5;padding:64px clamp(20px,4.4vw,72px) 0;color:#fff}.ft h2,.ft h3,.ft p,.ft ul{margin:0;padding:0;list-style:none}.ft h2{font-size:26px;font-weight:550;letter-spacing:-.03em;line-height:1.15;margin-bottom:12px}.ft h3{font-size:15px;font-weight:550;margin-bottom:8px}.ft a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;min-height:40px}.ft a:hover{text-decoration:underline;text-underline-offset:4px}.ft a:focus-visible,.nb button:focus-visible{outline:3px solid #ffc53d;outline-offset:2px}
+.ft nav{display:block;position:static}.ft nav.ft-tl{display:grid}.ft-c{display:grid;grid-template-columns:1.2fr 1.4fr .5fr;gap:40px;position:relative}.ft-2{columns:2;column-gap:28px}.ft-2 li{break-inside:avoid}.ft-note{font-size:14px;max-width:92ch;margin-top:36px!important;position:relative}
+.ft1{background:#1d4fe0}.ft-nm{font-size:13.100vw;font-weight:600;letter-spacing:-.065em;line-height:.95;white-space:nowrap;margin:36px 0 -.12em -.04em!important;color:#fff}
+.ft2{background:#0f1f4d;padding-bottom:44px}.ft-bm{position:absolute;inset:-40% auto -40% -30%;width:34%;background:linear-gradient(90deg,#0000,#3f73ff8c,#0000);transform:rotate(18deg);animation:ftb 9s ease-in-out infinite alternate}@keyframes ftb{to{left:100%}}.ft2 h2{font-size:clamp(34px,4.200vw,54px);letter-spacing:-.045em;margin-bottom:26px}.ft-top{position:relative}.ft-tl{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.ft-tl a{gap:14px;min-height:84px;padding:0 22px;border-radius:22px;background:#ffffff1c;font-size:18px;font-weight:500;transition:background .25s,color .25s}.ft-tl a:hover{background:#fff;color:#1d4fe0;text-decoration:none}.ft-tl svg{width:26px;flex:none;fill:none;stroke:currentColor;stroke-width:1.800;stroke-linecap:round;stroke-linejoin:round}.ft2 .ft-c{grid-template-columns:auto auto auto;justify-content:start;gap:12px 48px;margin-top:32px}.ft2 .ft-c a{min-height:0}.ft2 .ft-note{margin-top:24px!important;color:#cfe0ff}.ft .ft-tl a{white-space:normal;line-height:1.200}@media(max-width:1000px){.ft-tl a{padding:0 14px;gap:10px}}
+.ft3{background:#fff;color:#0f1f4d;padding-bottom:44px}.ft3 .ft-note{color:#43527a;padding-top:24px;border-top:1.500px solid #dbe8ff}
+body:not(.f1) .ft1,body:not(.f2) .ft2,body:not(.f3) .ft3{display:none}
+.nb,.nb-top{display:none}
+@media(max-width:760px){.m4 header .ic{display:none!important}#visit{padding-bottom:40px!important}.ft{padding:44px 20px 0}.ft-c{grid-template-columns:1fr;gap:26px}.ft-note{margin-top:26px!important}.ft-nm{font-size:19.500vw;line-height:.88;margin:30px 0 0 -.04em!important;padding-bottom:104px!important}.ft-nm span{display:block}.ft2,.ft3{padding-bottom:112px}.ft-tl{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px}.ft-tl a{min-height:66px;padding:0 12px;gap:9px;font-size:16px;line-height:1.200;border-radius:18px}.ft-tl svg{width:22px}.ft2 .ft-c{grid-template-columns:1fr;gap:4px;margin-top:22px}.ft-bm{width:90%;left:-120%}
+.b1 .nb1,.b2 .nb2,.b3 .nb3{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;background:#fff;border-radius:26px;box-shadow:0 10px 34px #0f1f4d40;padding:7px 6px;overflow:hidden}.b1 .nb1{display:flex;gap:6px}
+.nb button,.nb-top{font:500 14px/1.200 Onest,system-ui,sans-serif;color:#1d4fe0;background:none;border:0;cursor:pointer;-webkit-tap-highlight-color:transparent}.nb-r{display:flex}.nb-r button,.nb1 button{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 0;border-radius:18px;transition:background .25s}.nb svg,.nb-top svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.900;stroke-linecap:round;stroke-linejoin:round}.nb button.on{background:#dbe8ff}.nb button.nb-k{background:#1d4fe0;color:#fff}
+.nb-s{display:flex;overflow-x:auto;scrollbar-width:none;flex:1;-webkit-mask:linear-gradient(90deg,#000 86%,#0000);mask:linear-gradient(90deg,#000 86%,#0000);padding-right:26px}.nb-s::-webkit-scrollbar{display:none}.nb1 .nb-s button{flex:0 0 68px}.nb1 .nb-k{flex:0 0 68px}
+.nb-sh{display:grid;grid-template-rows:0fr;transition:grid-template-rows .38s cubic-bezier(.2,.8,.2,1)}.nb-sh>div{overflow:hidden;min-height:0;display:grid;grid-template-columns:1fr 1fr;gap:0 8px}.nb2.open .nb-sh{grid-template-rows:1fr}.nb-sh button{display:flex;align-items:center;gap:10px;min-height:58px;padding:0 12px;font-size:16px;text-align:left;border-radius:18px;background:#eef3ff;margin-bottom:8px}.nb-more[aria-expanded=true]{background:#dbe8ff}
+.b3 .nb-top{display:grid;place-items:center;position:absolute;z-index:9;right:14px;top:34px;width:48px;height:48px;border-radius:50%;background:#fff;box-shadow:0 6px 20px #0f1f4d30}}
+@media(max-width:370px){.nb button{font-size:13px}.nb-sh button{font-size:15px;padding:0 9px}}
+@media(prefers-reduced-motion:reduce){.ft-bm{animation:none;left:55%}.nb-sh{transition:none}}
+</style></head><body class="f1 b2 hero s1 r2 m4" data-m="4"><div id="top"><header></header><main><div class="sc"></div><div class="stage"><h1><span><u style="--w:0">Listened</u> <u style="--w:1">to.</u></span><i></i><span><u style="--w:2">Looked</u> <u style="--w:3">after.</u></span></h1><div class="dr"><img src="photos/cut.webp" width="1170" height="1002" alt="Dr. Bhavna Arora sitting in a green chair"></div></div><div class="b"><div class="rate" role="group" aria-label="Rated 4.9 out of 5 from 329 Google reviews"><span class="st" aria-hidden="true">★★★★★</span><b>4.9</b><small><span class="n">329</span> Google reviews</small></div><p>Dr. Bhavna Arora&rsquo;s family clinic in Ranjit Avenue, Amritsar.</p><div class="cta"><a class="btn" href="#">Book a visit</a><a class="btn line" href="#">Call the clinic</a></div></div></main></div><section id="care" aria-labelledby="care-h"><div class="top"><h2 id="care-h">What is troubling you?<span class="pa" lang="pa">ਕੀ ਤਕਲੀਫ਼ ਹੈ?</span></h2><div class="ar"><button id="a" aria-label="Previous problem"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button id="z" aria-label="Next problem"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div></div><div class="r" id="r"></div><div class="c"><div id="t" aria-live="polite"></div><span id="bk"></span></div></section><section id="read" aria-labelledby="read-h"><div class="dial"><svg id="rd-ring" viewBox="0 0 400 400" aria-hidden="true"></svg><canvas id="rd-v" data-shift="0" role="img" aria-label="Moving 3D picture of the inside of a blood vessel"></canvas><p class="num"><output id="rd-n" for="rd-r"></output><span id="rd-u"></span></p></div><div class="tx"><h2 id="read-h">What does your number mean?<span class="pa" lang="pa">ਤੁਹਾਡਾ ਨੰਬਰ ਕੀ ਕਹਿੰਦਾ ਹੈ?</span></h2><div class="pk" role="group" aria-label="Type of reading"><button data-k="sugar">Sugar</button><button data-k="bp">BP</button><button data-k="fever">Fever</button></div><div class="tr"><div id="rd-bar" aria-hidden="true"></div><input id="rd-r" type="range" aria-label="Your reading"></div><div aria-live="polite"><h3 class="zn" id="rd-zn"></h3><p id="rd-zt"></p></div><p id="rd-see"></p><a class="btn" href="#">Book a visit</a><p class="fine">A general guide for adults, not a diagnosis. The 3D picture is an illustration.</p></div></section><section id="doctor" aria-labelledby="doctor-h"><div class="t"><h2 id="doctor-h">Your family’s doctor.<span class="pa" lang="pa">ਤੁਹਾਡੇ ਪਰਿਵਾਰ ਦੀ ਡਾਕਟਰ</span></h2><p>Patients describe her as friendly and humble in their Google reviews. She runs a family clinic in Ranjit Avenue.</p><a class="btn" href="#">Book a visit</a></div><div class="sw"><div class="ln"></div><div class="cl"></div><div class="id"><figure><img loading="lazy" src="photos/arms.webp" width="1120" height="1512" alt="Dr. Bhavna Arora in a white coat with her arms crossed"></figure><h3>Dr. Bhavna Arora</h3><dl><div><dt>Qualification</dt><dd>MD Medicine (Alt.)<small>To be confirmed</small></dd></div><div><dt>Experience</dt><dd>20 years<small>To be confirmed</small></dd></div><div><dt>Registration</dt><dd>To be added</dd></div></dl></div></div></section><section id="reviews" aria-labelledby="reviews-h"><div class="rv-top"><div><h2 id="reviews-h">What do patients say?<span class="rv-pa" lang="pa">ਮਰੀਜ਼ ਕੀ ਕਹਿੰਦੇ ਹਨ?</span></h2><div class="rv-sc"><svg class="rv-st" viewBox="0 0 120 24" role="img" aria-label="Rated 4.9 out of 5"><path transform="translate(0 0)" d="M12 2.5l2.9 6 6.6.9-4.800 4.600 1.200 6.500L12 17.300 6.100 20.500l1.200-6.500L2.500 9.400l6.600-.9z"/><path transform="translate(24 0)" d="M12 2.5l2.9 6 6.6.9-4.800 4.600 1.200 6.500L12 17.300 6.100 20.500l1.200-6.500L2.500 9.400l6.600-.9z"/><path transform="translate(48 0)" d="M12 2.5l2.9 6 6.6.9-4.800 4.600 1.200 6.500L12 17.300 6.100 20.500l1.200-6.500L2.500 9.400l6.600-.9z"/><path transform="translate(72 0)" d="M12 2.5l2.9 6 6.6.9-4.800 4.600 1.200 6.500L12 17.300 6.100 20.500l1.200-6.500L2.500 9.400l6.600-.9z"/><path transform="translate(96 0)" d="M12 2.5l2.9 6 6.6.9-4.800 4.600 1.200 6.500L12 17.300 6.100 20.500l1.200-6.500L2.500 9.400l6.600-.9z"/></svg><span>4.9 from 329 Google reviews</span></div></div><button class="rv-ct" aria-pressed="false">Pause</button></div><div class="rv-film"><div class="rv-in"><div class="rv-lane"><ul><li class="rv-k"><b>12</b><p>reviews mention her friendly nature</p></li><li class=""><p class="rv-q">Explains things clearly and listens patiently.</p><small>Google review, in short</small></li><li class="rv-k"><b>4</b><p>reviews say she treats patients like family</p></li><li class=""><p class="rv-q">Kind about fees for people who cannot afford them.</p><small>Google review, in short</small></li><li class="rv-k"><b>6</b><p>reviews mention polite staff</p></li></ul><ul aria-hidden="true"><li class="rv-k"><b>12</b><p>reviews mention her friendly nature</p></li><li class=""><p class="rv-q">Explains things clearly and listens patiently.</p><small>Google review, in short</small></li><li class="rv-k"><b>4</b><p>reviews say she treats patients like family</p></li><li class=""><p class="rv-q">Kind about fees for people who cannot afford them.</p><small>Google review, in short</small></li><li class="rv-k"><b>6</b><p>reviews mention polite staff</p></li></ul><ul aria-hidden="true"><li class="rv-k"><b>12</b><p>reviews mention her friendly nature</p></li><li class=""><p class="rv-q">Explains things clearly and listens patiently.</p><small>Google review, in short</small></li><li class="rv-k"><b>4</b><p>reviews say she treats patients like family</p></li><li class=""><p class="rv-q">Kind about fees for people who cannot afford them.</p><small>Google review, in short</small></li><li class="rv-k"><b>6</b><p>reviews mention polite staff</p></li></ul><ul aria-hidden="true"><li class="rv-k"><b>12</b><p>reviews mention her friendly nature</p></li><li class=""><p class="rv-q">Explains things clearly and listens patiently.</p><small>Google review, in short</small></li><li class="rv-k"><b>4</b><p>reviews say she treats patients like family</p></li><li class=""><p class="rv-q">Kind about fees for people who cannot afford them.</p><small>Google review, in short</small></li><li class="rv-k"><b>6</b><p>reviews mention polite staff</p></li></ul></div><div class="rv-lane rv-back"><ul><li class=""><p class="rv-q">Answers messages and calls, even on Sundays and festival days.</p><small>Google review, in short</small></li><li class="rv-k"><b>7</b><p>reviews mention clear explanations</p></li><li class=""><p class="rv-q">Good knowledge of diabetes and general health.</p><small>Google review, in short</small></li><li class="rv-k"><b>7</b><p>reviews call her humble</p></li><li class=""><p class="rv-q">Gives proper treatment and advice, like family.</p><small>Google review, in short</small></li></ul><ul aria-hidden="true"><li class=""><p class="rv-q">Answers messages and calls, even on Sundays and festival days.</p><small>Google review, in short</small></li><li class="rv-k"><b>7</b><p>reviews mention clear explanations</p></li><li class=""><p class="rv-q">Good knowledge of diabetes and general health.</p><small>Google review, in short</small></li><li class="rv-k"><b>7</b><p>reviews call her humble</p></li><li class=""><p class="rv-q">Gives proper treatment and advice, like family.</p><small>Google review, in short</small></li></ul><ul aria-hidden="true"><li class=""><p class="rv-q">Answers messages and calls, even on Sundays and festival days.</p><small>Google review, in short</small></li><li class="rv-k"><b>7</b><p>reviews mention clear explanations</p></li><li class=""><p class="rv-q">Good knowledge of diabetes and general health.</p><small>Google review, in short</small></li><li class="rv-k"><b>7</b><p>reviews call her humble</p></li><li class=""><p class="rv-q">Gives proper treatment and advice, like family.</p><small>Google review, in short</small></li></ul><ul aria-hidden="true"><li class=""><p class="rv-q">Answers messages and calls, even on Sundays and festival days.</p><small>Google review, in short</small></li><li class="rv-k"><b>7</b><p>reviews mention clear explanations</p></li><li class=""><p class="rv-q">Good knowledge of diabetes and general health.</p><small>Google review, in short</small></li><li class="rv-k"><b>7</b><p>reviews call her humble</p></li><li class=""><p class="rv-q">Gives proper treatment and advice, like family.</p><small>Google review, in short</small></li></ul></div></div></div><p class="rv-fine">Numbers show how many reviews mention something. The rest are short summaries of real reviews, not exact words. <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Dr.%20Bhavna%20Arora%20E577%20Ranjit%20Avenue%20Amritsar">Read all reviews on Google</a></p></section><section id="videos" aria-labelledby="videos-h"><div class="vd-head"><h2 id="videos-h">Hear it from the doctor.<span class="vd-pa" lang="pa">ਡਾਕਟਰ ਤੋਂ ਸੁਣੋ</span></h2><p class="vd-lead">Short health videos from her YouTube channel.</p></div><div class="vd-flow"><div class="vd-c " data-k="0"><button class="vd-b" aria-label="Play video: Heart health"><img src="photos/v-PA2eySxZo9s.webp" alt="" loading="lazy" draggable="false"><i class="vd-pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.500v13l10.500-6.500z"/></svg></i><span class="vd-t">Heart health<small>0:40</small></span></button></div><div class="vd-c " data-k="1"><button class="vd-b" aria-label="Play video: Dengue and viral fever"><img src="photos/v-l6ZKlEb7VIs.webp" alt="" loading="lazy" draggable="false"><i class="vd-pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.500v13l10.500-6.500z"/></svg></i><span class="vd-t">Dengue and viral fever<small>1:48</small></span></button></div><div class="vd-c " data-k="2"><button class="vd-b" aria-label="Play video: BP and diet"><img src="photos/v-ap6j4VcwZG4.webp" alt="" loading="lazy" draggable="false"><i class="vd-pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.500v13l10.500-6.500z"/></svg></i><span class="vd-t">BP and diet<small>0:45</small></span></button></div><div class="vd-c " data-k="3"><button class="vd-b" aria-label="Play video: Fatty liver"><img src="photos/v-h4YNMRf9PBE.webp" alt="" loading="lazy" draggable="false"><i class="vd-pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.500v13l10.500-6.500z"/></svg></i><span class="vd-t">Fatty liver<small>0:46</small></span></button></div><div class="vd-c " data-k="4"><button class="vd-b" aria-label="Play video: Salt"><img src="photos/v-TCXc2ggG_6E.webp" alt="" loading="lazy" draggable="false"><i class="vd-pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.500v13l10.500-6.500z"/></svg></i><span class="vd-t">Salt<small>0:35</small></span></button></div><div class="vd-c " data-k="5"><button class="vd-b" aria-label="Play video: Stress"><img src="photos/v-eZjq7r_4uXM.webp" alt="" loading="lazy" draggable="false"><i class="vd-pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.500v13l10.500-6.500z"/></svg></i><span class="vd-t">Stress<small>0:28</small></span></button></div></div><div class="vd-nav"><button class="vd-ar" id="vd-p" aria-label="Previous video"><svg viewBox="0 0 24 24" width="22" stroke-width="2"><path d="M15 5l-7 7 7 7"/></svg></button><a class="vd-more" target="_blank" rel="noopener" href="https://www.youtube.com/@dr.bhavnaaroraranjitavenue7729">See all videos on YouTube</a><button class="vd-ar" id="vd-n" aria-label="Next video"><svg viewBox="0 0 24 24" width="22" stroke-width="2"><path d="M9 5l7 7-7 7"/></svg></button></div></section><section id="book" aria-labelledby="book-h"><div class="bk-w"><h2 id="book-h">Book your visit.<span class="bk-pa" lang="pa">ਆਪਣਾ ਸਮਾਂ ਲਓ</span></h2><div><div class="bk-bar"><i></i><i></i><i></i><i></i></div><div class="bk-top"><span id="bk-n"></span><button class="bk-back">Go back</button></div></div><div id="bk-box"></div></div></section><section id="visit" aria-labelledby="visit-h"><div class="vs-tx"><h2 id="visit-h">Where is the clinic?<span class="vs-pa" lang="pa">ਕਲੀਨਿਕ ਕਿੱਥੇ ਹੈ?</span></h2><div><p class="vs-k">Address</p><p class="vs-v">E‑577, E‑Block, Ranjit Avenue,<br>Gumtala Sub Urban, Amritsar 143001</p></div><div><p class="vs-k">Hours</p><p class="vs-v">10 am to 1 pm, 4 pm to 7 pm</p><p class="vs-n">Days and timings to be confirmed.</p></div><div><p class="vs-k">Phone</p><p class="vs-v">85588 77874</p></div><div class="vs-bt"><a class="vs-btn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=31.660099,74.861418"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i>Get directions</a><button class="vs-btn vs-line" id="vs-call"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.500 1.500a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg></i>Call the clinic</button></div><p class="vs-say" role="status"></p><p class="vs-sos"><b>Emergency?</b> For chest pain, trouble breathing, fainting or sudden weakness on one side, call 108 or go to the nearest hospital.</p></div><div class="vs-sc"><div class="vs-pl"><svg class="vs-map" viewBox="-700 -700 1400 1400" aria-hidden="true"><path class="m-park" d="M-848 130L-808 213L-762 191L-804 107L-848 130zM-460 123L-433 181L-498 213L-524 155L-460 123zM-543 -29L-526 2L-581 26L-594 -6L-543 -29zM-199 184L-183 218L-213 233L-230 197L-199 184zM50 601L98 702L-78 769L-120 678L50 601zM-130 867L-97 935L-129 948L-160 879L-130 867zM591 -421L601 -399L711 -453L700 -475L591 -421zM396 -477L352 -416L158 -338L136 -378L-203 -366L-232 -459L-174 -466L76 -478L193 -492L261 -516L290 -535L319 -551L330 -547L396 -477zM264 38L227 55L199 -3L237 -22L264 38zM281 -232L297 -199L370 -233L353 -266L281 -232zM-203 -22L-234 -87L-277 -68L-245 -1L-203 -22zM63 32L89 93L35 120L4 57L63 32zM-397 261L-370 312L-404 329L-430 276L-397 261z"/><path class="m-water" d="M1307 -640L1231 -665L1166 -666L332 -642M4254 -971L4124 -1228L4091 -1282L4007 -1344L3820 -1370L3593 -1459L3321 -1441L3259 -1396L3239 -1390L3219 -1390L3199 -1398L3172 -1406L3073 -1362L1697 -1173L1484 -1141L1452 -1160L1418 -1164L1382 -1154L1301 -1086L568 -815L500 -778L446 -740L403 -705L332 -642L186 -636L41 -642L-97 -621L-167 -592L-348 -486L-686 -275L-787 -235L-1354 -150L-1446 -119L-1666 -74L-2152 18L-2240 38L-2388 84L-2497 142L-2598 225L-2925 577L-3360 1024L-3433 1098L-3504 1181L-3524 1217L-3657 1545L-3723 1677L-3788 1748L-3848 1791L-3926 1830L-3997 1853L-4083 1861L-4154 1855L-4238 1830L-5560 1443L-5653 1408L-5908 1290L-6036 1228L-6713 1078L-7286 948L-7482 894L-7556 889L-8099 770L-8150 767L-8223 768L-8291 781L-8424 808L-8664 788L-8688 794L-8826 850L-8896 864L-9107 802L-9137 794L-9349 763L-10189 629L-10244 608L-10350 539L-10381 533L-10440 541L-10481 551L-10661 642L-10708 658L-10735 649L-10779 629L-10805 601L-10885 483L-11001 234L-11046 171L-11068 123L-11086 74L-11136 19L-11201 -29L-11254 -42L-11330 -37L-11366 -28L-11448 32L-11637 130L-11688 151L-11739 152L-11892 95L-11940 67L-11994 20L-12195 -83L-12502 -225L-12523 -239L-12577 -347"/><path class="m-build" d="M219 311L238 300L261 341L242 352L219 311zM378 313L394 303L399 311L382 321L378 313zM-12 319L13 303L18 311L-7 327L-12 319zM350 313L368 304L374 316L356 325L350 313zM45 411L70 398L86 429L61 442L45 411zM-115 329L-102 323L-91 345L-104 352L-115 329zM-67 305L-44 295L-33 318L-56 329L-67 305zM-16 305L-26 285L-3 274L7 294L-16 305zM-159 347L-138 338L-126 365L-146 374L-159 347zM358 329L376 318L381 327L363 338L358 329zM-92 317L-73 308L-62 333L-81 342L-92 317zM22 365L38 357L49 351L56 365L29 377L22 365zM66 456L90 443L107 475L80 487L66 456zM204 276L221 267L229 282L211 291L204 276zM364 289L382 280L389 294L372 303L364 289zM344 361L359 354L365 366L350 373L344 361zM187 245L207 235L212 246L193 255L187 245zM-139 126L-100 106L-93 119L-132 139L-139 126zM-163 81L-122 60L-114 74L-155 96L-163 81zM323 206L347 195L353 209L329 219L323 206zM-182 61L-132 39L-125 54L-175 77L-182 61zM-152 105L-107 83L-100 98L-145 119L-152 105zM-417 116L-399 105L-391 117L-409 128L-417 116zM-403 58L-390 52L-383 68L-396 74L-403 58zM-434 76L-412 65L-404 80L-426 92L-434 76zM-354 158L-344 153L-334 171L-343 176L-354 158zM307 143L325 136L331 148L311 155L307 143zM39 419L42 428L49 425L45 416L39 419zM-230 425L-218 450L-200 441L-213 417L-230 425zM-203 365L-193 378L-207 387L-215 369L-203 365zM178 206L186 224L200 218L193 199L178 206zM40 290L34 293L37 300L46 296L40 290zM74 490L107 475L111 487L80 503L74 490z"/><path class="m-small" d="M154 1248L149 1242L111 1202L29 1034L22 1019L9 988L-140 677M-187 -261L-195 -257L-233 -238L-396 -159L-457 -129L-522 -101L-563 -80L-664 -36L-708 -15L-715 -11L-766 -114L-773 -129L-778 -144L-781 -157L-784 -174L-786 -196L-785 -208L-784 -220M-211 1327L-177 1297L-64 1203L-69 1191L-90 1151L-115 1097L-134 1058L-152 1019L-163 998L-170 983L-185 950L-199 921L-227 862L-236 842L-245 822L-249 816L-265 782L-280 754L-291 729M-15 25L82 -23M121 -31L219 -79M-1 55L63 28L98 11M36 128L95 99L132 81M63 28L95 99M227 61L194 -4M123 -271L63 -241L14 -221L11 -219L8 -216L8 -212L9 -208L41 -137L-52 -91L-55 -89L-56 -87L-57 -85L-56 -83M63 -241L100 -166L132 -100M-56 -83L-27 -26M62 -67L82 -23L98 11L132 81L144 108M221 -209L276 -234L358 -272M276 -234L329 -126M516 -279L524 -283L630 -330M733 -105L728 -116L713 -149L630 -330L623 -339L551 -484L530 -529L490 -612L488 -617M241 -28L194 -4L143 16M339 8L366 60L371 71M363 -83L394 -20M275 -100L329 -126L409 -165L460 -191M199 -257L331 -324L380 -349M331 -324L358 -272L409 -165M245 -160L192 -135L132 -100L94 -82L62 -67L-27 -26L-36 -20L-83 4M94 -82L121 -31L143 16L173 78L174 80L177 82L179 82M348 -410L356 -398L380 -349L430 -251L460 -191L483 -141L512 -79M164 -327L172 -313L199 -257L221 -209L245 -160L275 -100L298 -54M241 -28L298 -54L363 -83L483 -141L539 -170L547 -174M368 209L392 260L415 314M331 351L367 337L415 314L494 277M470 224L494 277L518 328L543 380M495 150L519 202L540 250L566 302L593 355M846 -628L839 -625L834 -624L822 -622L799 -622L637 -619L547 -618L499 -616L490 -612L481 -607L475 -601L469 -590L425 -509L408 -481L404 -476L398 -471M383 453L413 441L425 436L543 380L593 355L638 335L700 465L703 472L724 539M690 -98L695 -86L704 -66L735 -1L748 28L772 77L643 140L597 164L519 202L470 224L392 260M304 236L315 232L368 209L495 150L569 112L620 91L713 45L748 28M327 123L339 148L368 209M339 148L538 50L674 -19L677 -19L681 -18L682 -17L684 -14L713 45M-223 355L-229 345M283 143L297 179L315 232L321 271L328 341L331 351L369 449M175 561L186 557L273 514L306 498L356 473M485 711L375 484M546 759L534 751L485 711M369 449L377 449L383 453L388 458L390 465L389 473L384 479L375 484L369 484L364 482L359 478L356 473L355 467L355 462L358 456L362 452L369 449M-266 266L-215 240L-174 224L-151 269M-58 167L-105 190L-125 200L-126 202L-126 203L-126 205L-126 207L-107 249M-125 146L-105 190M-125 146L-82 121M-198 -18L-143 -45L-142 -47L-142 -49L-142 -51L-156 -78L-206 -181L-264 -152M-369 -101L-264 -152L-236 -93L-198 -18L-245 5L-304 34M-341 -43L-281 -72L-236 -93M-281 -72L-245 5M-127 25L-103 77L-82 121L-58 167L-35 214L-18 245M-243 314L-151 269L-107 249L-35 214M-581 36L-520 9M-440 66L-426 99L-393 167L-375 204L-331 297L-320 318L-310 336L-301 353M-375 204L-348 191L-311 176M-457 -129L-424 -61L-400 -13L-376 35M-396 -159L-369 -101L-364 -91L-341 -43L-304 34L-274 94M-664 -36L-641 12L-600 96L-583 136L-567 170L-535 241L-517 273L-500 310L-456 402M-522 -101L-478 -12L-459 28L-440 66M-600 96L-562 79L-459 28M-641 12L-600 -7L-542 -35L-520 9L-478 -12M-600 -7L-581 36L-562 79M-634 161L-626 157L-583 136L-440 66L-434 63L-376 35L-335 122M-736 -349L-728 -346L-721 -343L-714 -342L-706 -344L-698 -349L-676 -369L-651 -389L-646 -393L-642 -395L-637 -396L-628 -401L-607 -414L-577 -434L-567 -441L-562 -448L-559 -454L-556 -464L-556 -470L-557 -484L-561 -495L-566 -502L-577 -512L-609 -532L-621 -544L-625 -555L-629 -568L-634 -587L-638 -610L-639 -615L-640 -620L-639 -624L-639 -628L-636 -636L-635 -641L-634 -645L-634 -656L-632 -668L-614 -717L-609 -714L-604 -710L-598 -703L-587 -690L-575 -674L-551 -640L-534 -618L-509 -591L-454 -596M-640 -620L-649 -621L-663 -621L-667 -620L-672 -618L-684 -613L-697 -604L-710 -594L-744 -569L-753 -562L-759 -554L-761 -549L-763 -542L-763 -532L-761 -524L-762 -516L-764 -506L-768 -499L-773 -493L-777 -488L-780 -487L-784 -486L-789 -487M-454 -596L-396 -597L-354 -599L-220 -605L-211 -607L-203 -609L-190 -616L-168 -626L-153 -632L-129 -640L-95 -648L-81 -652L-61 -656L-42 -659L-10 -664L53 -673L70 -673L123 -674M-577 -512L-557 -536L-538 -559L-527 -571L-509 -591M-690 -250L-697 -261M-736 -349L-740 -352L-764 -373L-785 -389L-803 -402L-815 -418L-819 -426L-823 -435L-810 -453L-797 -473L-789 -487L-795 -493L-856 -517L-895 -530L-907 -534L-919 -538L-946 -548L-965 -554L-990 -564L-1010 -570L-1123 -610L-1172 -628L-1196 -637L-1246 -656L-1261 -661L-1308 -679L-1346 -693L-1428 -721L-1443 -727L-1498 -746L-1564 -770L-1597 -784L-1651 -805L-1663 -809L-1716 -825L-1756 -836M-697 -261L-704 -276M-704 -276L-709 -284M144 108L144 109L143 110L141 112L56 156L53 156L51 156L48 154M48 154L36 128L-1 55L-15 25L-36 -20M114 -295L123 -271L192 -135L219 -79L241 -28L271 39M179 82L227 61L271 39L339 8L394 -20L512 -79L525 -53M-229 345L-243 314L-266 266L-311 176L-335 122L-284 99L-274 94L-246 81L-194 56L-127 25L-92 8L-83 4M634 -625L637 -619L648 -596L672 -544L701 -482L713 -456L719 -444L743 -398L781 -321L834 -212M713 -149L763 -176L788 -188L834 -212L883 -235L906 -246L924 -254L931 -256M64 585L53 590L-14 620L-22 624L-96 657L-131 673L-140 677M64 585L79 618L82 624L113 692L118 702L156 785L190 859L196 872L225 934M-245 822L-164 783L-124 766M-340 859L-286 833L-249 816M-265 782L-222 761L-183 744L-164 783M-71 980L-89 942L-127 864M-87 846L-127 864L-165 881M-227 862L-183 842L-105 808M-183 842L-165 881L-127 960M-236 842L-273 861L-328 891M-10 998L-29 962L-42 940L-87 846L-105 808L-124 766L-167 677L-170 670L-189 629L-207 588M-466 293L-422 386M713 -456L794 -496M611 -514L644 -451M-140 677L-145 666L-215 517L-219 509L-279 382M-400 -13L-341 -43M582 -500L614 -437M715 -520L834 -581M655 -355L692 -281M79 618L162 579L171 577M690 -373L724 -303M-535 154L-501 220L-484 256M-426 99L-459 116L-535 154L-567 170M-568 298L-559 293L-517 273L-484 256L-410 220L-375 204M-501 220L-427 183L-393 167M-500 310L-466 293L-434 275L-394 255M776 -573L766 -591L764 -596L762 -597L760 -597L758 -597L756 -597L750 -594L698 -571L695 -569L694 -567L694 -564L695 -561L715 -520L727 -494M-505 428L-495 423L-456 402L-422 386L-388 370L-310 336M530 -529L609 -565L613 -566L616 -566L620 -566L624 -564L627 -558L642 -529L671 -469M701 -482L727 -494L780 -521L811 -536L847 -554L872 -566M551 -484L582 -500L611 -514L642 -529L672 -544M-481 477L-487 467L-505 428L-516 405L-568 298L-619 198L-634 161M623 -339L655 -355L658 -357L690 -373L743 -398L827 -435L854 -448M389 386L367 337M518 328L389 386L413 441M-381 -454L-393 -472M-374 -443L-381 -454M-507 -845L-507 -814L-506 -760L-505 -756L-503 -754L-500 -754L-445 -754M-73 -1068L-73 -941L-74 -844M-231 -843L-175 -843L-136 -843L-93 -844L-74 -844L-10 -845L50 -847L147 -845M-393 -472L-395 -479L-396 -484L-396 -492L-396 -597L-398 -688L-398 -692L-400 -695L-402 -697L-406 -698L-436 -700L-440 -701L-442 -704L-444 -708L-445 -712L-445 -754L-444 -847L-507 -845L-510 -876L-511 -932L-512 -999L-467 -1000L-456 -1000L-415 -1001L-381 -1002L-351 -1002L-346 -1002L-343 -1004L-342 -1007L-341 -1012L-343 -1061L-343 -1063L-344 -1066L-347 -1068L-351 -1069M-93 -789L-11 -790M-94 -748L-11 -750M-93 -844L-93 -789L-94 -748L-95 -648M481 -793L425 -754L408 -742L392 -729L379 -717L367 -706L349 -688L339 -680L327 -673L310 -667L292 -666L269 -667L242 -669M131 -725L314 -720L347 -718L379 -717M242 -669L135 -674L123 -674M143 -813L275 -814M51 -790L140 -791M51 -790L50 -847M133 -743L24 -745M-10 -889L-10 -845L-11 -790L-11 -750L-10 -664M153 -888L-10 -889L-36 -890M-170 -969L-171 -943L-175 -843M-444 -847L-334 -848L-329 -850L-326 -852L-325 -857L-324 -863L-323 -898L-323 -902L-321 -904L-318 -906L-316 -906L-307 -906L-272 -906L-193 -908L-188 -909L-186 -912L-185 -916L-185 -920L-186 -969L-170 -969L-140 -969L-139 -941L-136 -843L-137 -812M-860 -182L-858 -113L-858 -98L-857 -60L-857 -58L-858 -56L-860 -54L-862 -53L-942 -53L-945 -53L-947 -52L-950 -51M-757 -115L-766 -114L-858 -113M-856 128L-808 219M-799 100L-754 193M-911 154L-856 128L-799 100L-745 75M-941 100L-911 154L-862 246M-715 636L-769 536L-886 324L-914 272L-991 136L-991 132L-991 128L-989 125L-987 122L-941 100L-857 59L-772 18L-715 -11M-674 224L-700 169L-745 75L-772 18M-914 272L-862 246L-808 219L-754 193L-700 169M-619 198L-633 205L-674 224L-886 324M-315 682L-371 708L-434 738L-438 744L-439 749L-439 754L-438 758L-417 792L-411 800M-291 729L-315 682L-323 665L-340 634L-344 626L-367 580L-372 571M-547 694L-542 703L-452 884M-564 536L-482 641L-476 649M-215 517L-236 526L-367 580L-392 591L-476 649L-542 703L-820 916M-826 905L-547 694L-482 641L-397 581L-372 571L-219 509M-215 -451L-210 -443L-177 -416M-245 -452L-215 -451L-209 -454L-180 -457L-25 -461M388 -458L367 -469L361 -458L350 -448L321 -437L148 -386L141 -392L135 -393L126 -390L123 -382L121 -380L-195 -372L-216 -430L-210 -443M172 -313L356 -398M41 -137L100 -166M-206 -181L-233 -238M-174 224L-189 195L-197 179M95 369L83 373L22 397L14 401L-93 452L-107 459M-110 452L-97 445L10 394L18 390L78 362M64 585L99 568L62 478L22 397L18 390L-14 324L-127 380L-133 383L-137 385L-138 390L-138 395L-110 452L-107 459L-55 559L-35 598M-632 553L-664 576L-697 599L-834 344L-755 305L-632 553M-664 576L-655 591M-616 238L-530 412L-525 423L-513 463L-565 497L-576 511L-594 526L-632 553L-664 576L-697 599L-834 344L-755 305L-714 286L-688 273L-657 258L-616 238M-516 405L-530 412M-427 183L-459 116M-364 314L-394 255L-410 220M-405 335L-364 314L-331 297M-434 275L-405 335L-388 370M-315 772L-286 833M-372 802L-315 772L-280 754M-340 859L-372 802L-387 775M-323 665L-280 647L-278 647L-276 648L-274 650L-266 667L-265 669L-249 703M-183 744L-207 686M-170 670L-207 686L-249 703L-222 761M-291 729L-387 775L-417 792M257 734L156 785M950 -7L853 -82L850 -83L848 -84L845 -84L840 -82M956 -28L950 -7L949 -5L949 -3L950 -2L958 6L958 8L957 11L933 80L931 83L930 83L928 83L926 83L919 78L918 76L914 62L913 61L911 60L910 60L869 92M540 250L618 213M566 302L645 266L618 213L597 164M798 151L860 232L869 242L869 243L869 244L869 244L839 268L827 278L776 320L766 328L765 328L764 328L764 328L740 294M841 143L853 159L886 199L902 220M824 97L848 79L853 77L857 78L859 80L869 92L829 126L798 151L766 177M620 91L643 140L664 191L667 199L671 208L690 235L694 240L717 267L740 294L813 237L766 177L690 235M735 -1L770 -17L851 -56L840 -82L832 -100M-609 -532L-618 -525L-623 -521L-628 -518L-633 -516L-635 -515L-637 -515L-645 -518L-647 -518L-649 -517L-651 -516L-655 -513L-656 -512L-658 -512L-659 -512L-661 -513L-675 -524M-761 -524L-751 -518L-738 -510L-728 -503L-707 -487L-689 -472L-680 -466L-666 -458L-661 -456L-654 -455L-646 -455M-868 -397L-862 -383L-851 -349L-848 -341L-845 -336L-841 -331L-834 -327L-815 -315L-800 -307L-795 -304L-785 -304L-780 -306L-771 -310L-766 -315L-753 -332L-745 -345L-740 -352M-35 598L-28 613M-126 389L-124 393L-97 445L-93 452L-46 553L-20 608L-14 620M-28 613L-20 608L89 560L46 464L14 401L10 394L-15 341L-20 334L-29 336L-123 384L-125 386L-126 389M-55 559L-46 553M89 560L99 568M-104 646L-96 657M-145 666L-136 661L-104 646L-28 613M-28 613L-22 624M106 979L206 932L213 927L208 913L189 875L182 862L145 785L108 708L106 705L103 698L53 590M94 985L83 960L71 932L65 920L36 856L-6 766L-8 756L-8 751L-7 751L-2 747L103 698L113 692M118 702L108 708L7 750L3 757L3 764L11 777L13 782L71 905L76 915L82 928L106 979M65 920L76 915L182 862L190 859M196 872L189 875L82 928L71 932M-7 751L3 757M11 777L21 782L26 789L73 890L75 897L71 905M171 577L168 583L82 624M171 577L179 572L191 567M827 278L860 351L871 375L874 382L874 385L874 390L873 404L873 409L873 413L874 419L882 435L890 451M813 237L839 268M841 143L829 126M-634 161L-715 -11M-778 -221L-777 -210L-776 -198L-774 -176L-773 -165L-770 -154L-766 -139L-761 -126L-757 -115L-755 -112L-731 -62L-708 -15L-669 68L-626 157L-583 248L-559 293L-511 392L-495 423L-477 462L-472 472M-633 205L-616 238M288 184L261 197L238 210L220 219L243 264L262 255L286 243L297 268L309 272M238 210L262 255M261 197L286 243M-279 382L-284 371M-271 365L-268 377L-209 504L-205 513L-136 661L-131 673L-57 826L19 983L33 1013L41 1028L117 1193L119 1195L157 1233L163 1238M-219 509L-209 504M-205 513L-215 517M-344 626L-296 604L-217 569M-207 588L-217 569M645 266L665 256L694 240M691 308L665 321L638 335M153 175L163 198L306 498M163 198L191 186L275 148M362 452L318 345L315 320L309 272L308 258L304 236L302 226L288 184L275 148L263 124L257 111M268 106L273 119L283 143M384 479L404 526L448 617L492 705L539 746L551 753M547 -618L548 -625M398 -471L388 -458L375 -443L348 -410L164 -327L116 -302L115 -301L114 -299L114 -295M398 -471L401 -480L404 -486L440 -546L471 -603L474 -607L478 -612L483 -615L488 -617L492 -619L499 -621L512 -623L533 -624L548 -625L634 -625L748 -627L824 -628L834 -630L841 -632L846 -637L851 -643L856 -647L861 -651L869 -653L880 -654L1027 -656L1183 -659L1218 -658L1238 -656L1255 -654L1266 -654L1277 -656M930 -204L869 -170L733 -105L706 -92L695 -86L610 -45M604 -55L690 -98L728 -116L931 -219M430 -251L513 -292M-858 -98L-907 -99M-1187 -197L-1180 -192L-1177 -190L-1173 -190L-1167 -189L-1125 -192L-1115 -194L-1107 -196L-1099 -199L-1092 -202L-1087 -204L-1083 -205L-1077 -205L-1059 -207L-1052 -208L-1044 -209L-1034 -211L-1008 -217L-1001 -219L-995 -220L-989 -221L-981 -223L-965 -224L-952 -225L-943 -226L-936 -227L-876 -238L-871 -239L-866 -239L-860 -239M-709 -284L-745 -345M51 -790L13 -792M-278 -650L-356 -648M-354 -599L-356 -648L-359 -768M781 -321L813 -338L833 -348L846 -355L867 -364L870 -365L883 -371L888 -374L892 -378L894 -385L894 -390L891 -399L883 -414L876 -425L869 -433L864 -438L854 -448M763 -176L721 -258L719 -263L719 -266L720 -268L724 -271L735 -278L737 -279L740 -278L743 -276L746 -272L788 -188M665 -425L690 -373M629 -407L658 -357M-553 -611L-527 -571M-396 -492L-468 -492L-485 -492L-487 -491L-488 -490L-488 -487L-487 -483L-468 -443L-467 -441L-465 -440L-463 -439L-460 -439L-454 -443L-424 -461L-395 -479M375 -443L456 -283M-860 -54L-810 -54L-806 -53L-803 -51L-801 -48L-772 18M-563 -80L-542 -35M-400 87L-348 191M-284 99L-257 151L-238 190L-235 197L-215 240M-235 197L-197 179L-149 157L-125 146M-197 179L-219 132L-246 81M-257 151L-219 132M-103 77L-170 109M-159 131L-170 109L-194 56M538 50L569 112M315 320L271 343L268 343L265 343L264 341L191 186M273 514L293 552M272 563L293 552L312 542M304 803L379 765L397 756L399 754L400 752L399 748L379 711L377 709L373 707L371 704L369 702L369 700L368 694L368 690L367 687L366 683L344 631M379 765L420 856M548 734L532 708L517 681L481 597L472 570L458 527L456 524L443 484L425 436M443 484L539 462L543 462L546 463L549 466L551 470L559 509L567 552L573 586M456 524L559 509M670 589L662 572L660 564L657 546L648 481M589 447L593 485L594 488L596 489L602 489L610 488L648 481L703 472M772 77L789 111L792 114L795 116L798 115L824 97L770 -17L749 -59L738 -79L737 -80L736 -81L735 -81L732 -80L704 -66M-392 663L-371 708M-477 699L-463 714L-461 715L-459 715L-457 714L-424 689L-392 663L-385 658L-374 650L-368 647L-340 634M832 -100L749 -59M851 -56L872 -11L873 -7L873 -3L873 -1L856 18L844 31L830 43L829 44L830 45L830 47L849 69L853 77M717 267L765 228M851 470L825 422L813 397L810 389L808 382L807 374L806 364L804 359L801 353L795 345L776 320M592 561L657 546M472 570L567 552M610 488L616 526M-266 667L-189 629M-217 569L-236 526M-141 172L-189 195M-149 157L-141 172L-126 202M930 -204L930 -157L918 -149L890 -130L832 -100M-688 273L-576 511L-567 523M-388 433L-380 453L-354 441M-380 453L-473 502L-496 503L-505 500L-511 496"/><path class="m-mid" d="M-177 1810L-176 1790L-170 1743L-168 1727L-165 1711L-151 1650L-141 1611L-64 1507L-58 1499L37 1378L93 1311L149 1242L157 1233L182 1205L205 1176L296 1059L313 1038L361 969L367 961L397 920L408 910L473 837L534 751L539 746L548 734L589 684L623 644L670 589L676 582L724 539L736 530L806 491L851 470L890 451L926 434L949 424L973 410L988 402L996 397L1016 387L1023 383L1124 343L1132 339L1196 307L1278 271L1318 254L1329 250L1340 247L1421 239L1429 238L1491 236L1501 235L1510 235L1549 238L1558 238L1567 239L1575 240L1592 244L1611 248L1632 254L1668 264L1687 272L1696 276L1729 297L1736 302L1752 316L1838 393L1866 429L1888 465L1897 484L1913 529L1923 579L1935 637L1947 697L1980 891L1998 975L2016 1067L2022 1090L2052 1230L2055 1247L2060 1269L2087 1393L2132 1601L2141 1657L2142 1662L2141 1672M602 -41L597 -52L554 -139L539 -170L535 -183L532 -196L526 -225L521 -252L516 -279L513 -292L512 -297L506 -317L501 -331L490 -355L480 -374L469 -394L458 -409L404 -476L401 -480L325 -568L315 -577L307 -585M122 -666L123 -674L131 -725L133 -743L140 -791L143 -813L147 -845L153 -888L164 -971L171 -1024L176 -1064L187 -1140L189 -1155L207 -1295L213 -1339L228 -1450L247 -1622L256 -1695L274 -1837L277 -1861L282 -1891L287 -1921L289 -1932L289 -1937L298 -1998L306 -2071L319 -2152L328 -2208L330 -2222L337 -2287L341 -2317L343 -2333L346 -2355L356 -2411L360 -2434L366 -2475L375 -2541L389 -2623L395 -2666L402 -2705L404 -2718L441 -2974L443 -2984L445 -3021L446 -3048L445 -3055L445 -3063L444 -3068L443 -3076L439 -3089L425 -3123L419 -3137L399 -3176L381 -3206L335 -3286L330 -3294L328 -3300L326 -3308L324 -3325L342 -3677L342 -3716L335 -3779L333 -3800L329 -3817L327 -3824L320 -3839L315 -3847L309 -3854L284 -3880L238 -3924L234 -3929L231 -3934L221 -3955L205 -3996L198 -4018L195 -4040L193 -4057L192 -4110L194 -4135L201 -4196L204 -4228L206 -4261L208 -4281L208 -4305L207 -4334L201 -4384L198 -4415L193 -4457L193 -4479L196 -4502L210 -4558L231 -4643L234 -4664L234 -4686L227 -4715L217 -4745L202 -4775L194 -4788L189 -4793M122 -616L126 -592L129 -580L135 -566L152 -521M122 -666L122 -616M-910 785L-903 780L-897 776L-890 771L-715 636L-655 591L-567 523L-503 474L-487 467L-477 462L-284 371L-271 365L-229 345L-18 245L-6 240L10 233M-244 -450L-240 -448L-237 -444L-217 -385L-208 -357L-187 -261L-149 -150L-109 -57L-83 4L-1 169L21 223M25 224L59 208L257 111L268 106L366 60L393 47L423 33L425 32L597 -52L604 -55M610 -45L602 -41L508 5L371 71L273 119L263 124L153 175L63 219L32 234M17 244L15 243L13 242L11 239L10 234L10 233L10 230L12 228L13 226L16 224L21 223L25 224L29 226L31 229L32 234L31 238L30 240L29 242L25 244L21 245L17 244M30 240L95 369L99 379L186 557L191 567L262 718L304 803L319 834L343 864L368 887L408 910L414 915M12 228L-49 93L-92 8L-120 -52L-167 -168L-195 -257L-222 -364L-245 -441L-245 -445L-244 -450M405 925L397 920L379 906L350 886L321 854L293 810L257 734L220 658L179 572L175 561L87 381L83 373L78 362L46 296L21 245M15 243L-3 250L-90 291L-199 344L-223 355L-268 377L-279 382L-388 433L-470 471L-472 472L-481 477L-497 485L-511 496L-564 536L-639 594L-891 786L-897 791L-904 795M1428 -1075L1402 -1068L1396 -1066L1316 -1035L1068 -944L1018 -929L904 -896L834 -869L809 -860L686 -816L598 -783L537 -753L497 -725L447 -684L412 -649M325 -568L304 -555L256 -531L245 -525L225 -517L206 -510L177 -502L157 -498L117 -490L69 -485L-2 -481L-58 -480L-77 -479L-125 -476L-150 -474L-199 -468L-247 -458L-286 -442L-312 -430L-340 -415L-514 -317L-620 -259L-635 -250L-653 -241L-675 -230L-696 -221L-729 -209L-754 -202L-776 -198L-786 -196L-860 -182L-972 -162L-1010 -155L-1028 -152M412 -649L392 -629M392 -629L360 -600L344 -584L333 -575L325 -568M-247 -458L-245 -452L-244 -450M-661 -263L-624 -296L-582 -323L-480 -381L-391 -433L-374 -443L-337 -463L-308 -478L-267 -493L-260 -496L-233 -505L-184 -511L-117 -514L-80 -516L-63 -517L-32 -518L20 -519L79 -520L128 -518M317 -593L324 -585L333 -575L375 -524L404 -486L408 -481L450 -434L465 -415L474 -402L483 -388L496 -362L511 -330L519 -306L524 -283L542 -186L547 -174L559 -149L575 -113L604 -55L610 -45"/><path class="m-big" d="M393 -651L361 -618M351 -625L379 -653M-657 -252L-660 -251L-681 -241L-703 -232L-725 -225L-754 -216L-777 -210L-785 -208L-800 -205L-968 -174L-1030 -160M-1040 -170L-971 -185L-812 -214L-784 -220L-778 -221L-745 -230L-716 -240L-690 -250L-675 -256L-661 -263M379 -653L449 -721L463 -733L479 -746L498 -760L515 -771L531 -781L549 -791L569 -801L596 -813L623 -823L702 -851L857 -907L966 -945M830 -883L811 -877L707 -839L667 -826L629 -812L580 -792L556 -781L533 -767L516 -756L501 -746L486 -735L466 -718L442 -697L393 -651M-260 -496L-247 -458M128 -518L143 -519L152 -521L176 -526L197 -532L218 -539L249 -552L270 -562L293 -575L307 -585L317 -593L328 -603L351 -625M361 -618L343 -601L324 -585L315 -577L290 -560L254 -542L231 -531L201 -519L175 -513L142 -507L102 -503L70 -500L17 -498L-80 -492M-631 -280L-605 -294L-564 -316L-491 -359L-407 -409L-367 -433L-338 -449L-285 -474L-262 -483L-242 -490L-218 -496L-187 -500L-146 -503L-101 -504M-100 -491L-172 -488L-202 -485L-224 -480L-240 -476L-258 -469L-274 -463L-291 -455L-336 -434L-392 -402L-485 -349L-626 -269M-81 -505L-64 -505L14 -508L75 -512L128 -518M-81 -505L-63 -517M-58 -480L-80 -492M-80 -492L-100 -491M-101 -504L-81 -505M-661 -263L-631 -280M-626 -269L-657 -252"/></svg><span class="vs-ring"></span></div><div class="vs-pin"><b>Dr. Arora’s clinic</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 23s8-7.500 8-13.500a8 8 0 0 0-16 0C4 15.500 12 23 12 23z"/><circle cx="12" cy="9.500" r="3"/></svg></div></div><a class="vs-osm" target="_blank" rel="noopener" href="https://www.openstreetmap.org/copyright">Map © OpenStreetMap contributors</a></section><footer id="foot"><div class="ft ft1"><div class="ft-c"><div><h2>Dr. Bhavna Arora</h2><p>E‑577, E‑Block, Ranjit Avenue,<br>Gumtala Sub Urban, Amritsar 143001</p><p>85588 77874</p></div><nav aria-label="Sections"><h3>On this page</h3><ul class="ft-2"><li><a href="#care" data-go="care">Health problems</a></li><li><a href="#read" data-go="read">Check your number</a></li><li><a href="#doctor" data-go="doctor">The doctor</a></li><li><a href="#reviews" data-go="reviews">Reviews</a></li><li><a href="#videos" data-go="videos">Videos</a></li><li><a href="#book" data-go="book">Book a visit</a></li><li><a href="#visit" data-go="visit">Visit us</a></li></ul></nav><div><h3>Follow</h3><ul><li><a href="https://www.youtube.com/@dr.bhavnaaroraranjitavenue7729" target="_blank" rel="noopener">YouTube</a></li><li><a href="https://www.instagram.com/bhavnaarora2014/" target="_blank" rel="noopener">Instagram</a></li></ul></div></div><p class="ft-note">This is a sample, not the official website. Clinic details still need the doctor’s approval. Health information here is general and does not replace seeing a doctor. Photos and videos of the doctor are from her own Instagram and YouTube, and the clinic photo is from her Google listing. Other photos are from Unsplash and do not show her patients. The 3D pictures are illustrations.</p><p class="ft-nm" aria-hidden="true"><span>Dr. Bhavna </span><span>Arora</span></p></div></footer><nav class="nb nb2" aria-label="Sections"><div class="nb-sh" id="nb-sh" inert><div><button data-go="care"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 8.500c0 5-8 11-8 11s-8-6-8-11a4.300 4.300 0 0 1 8-2 4.300 4.300 0 0 1 8 2z"/></svg><span>Health problems</span></button><button data-go="read"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17a8.500 8.500 0 1 1 16 0M12 15l4-5"/><circle cx="12" cy="15.500" r="1.500"/></svg><span>Check your number</span></button><button data-go="doctor"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c.6-4.500 4-6.500 8-6.500s7.400 2 8 6.500"/></svg><span>The doctor</span></button><button data-go="reviews"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3.500 2.600 5.400 5.900.8-4.300 4.100 1 5.900-5.200-2.800-5.200 2.800 1-5.900L3.500 9.700l5.900-.8z"/></svg><span>Reviews</span></button><button data-go="videos"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="4"/><path d="M10 9.500v5l4.500-2.500z"/></svg><span>Videos</span></button><button data-go="visit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.200 7-11.500a7 7 0 0 0-14 0C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg><span>Visit us</span></button></div></div><div class="nb-r"><button data-go="care"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 8.500c0 5-8 11-8 11s-8-6-8-11a4.300 4.300 0 0 1 8-2 4.300 4.300 0 0 1 8 2z"/></svg><span>Problems</span></button><button data-go="doctor"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c.6-4.500 4-6.500 8-6.500s7.400 2 8 6.500"/></svg><span>Doctor</span></button><button data-go="book" class="nb-k"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="3"/><path d="M4 10h16M8 3v4M16 3v4"/></svg><span>Book</span></button><button class="nb-call"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.500 1.500a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg><span>Call</span></button><button class="nb-more" aria-expanded="false" aria-controls="nb-sh"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg><span>More</span></button></div></nav><script>const P=[['sugar','Sugar','ਸ਼ੂਗਰ','Thirsty, tired or passing urine often? Get it checked, and bring your readings if you have them.'],['bp','Blood pressure','ਬਲੱਡ ਪ੍ਰੈਸ਼ਰ','High BP often has no signs at all. A quick check tells you where you stand.'],['fever','Fever','ਬੁਖ਼ਾਰ','Fever, weakness or a urine infection. Don’t keep guessing with medicines at home.'],['food','Food and stress','ਖਾਣ-ਪੀਣ','Small changes you can keep up at home, for weight, cholesterol, thyroid and stress.'],['parent','Care for parents','ਬਜ਼ੁਰਗਾਂ ਦੀ ਦੇਖਭਾਲ','Regular checks, with their medicines and reports looked at together.']];
 
-<section id="care" class="care" aria-labelledby="care-h">
-  <h2 id="care-h">What brings you in?</h2>
-  <div class="panels" id="panels">
-    <article class="on"><img src="photos/sugar.webp" alt="" width="1300" height="997" loading="lazy"><button type="button" aria-expanded="true">Sugar</button><div><p lang="pa">ਸ਼ੂਗਰ</p><h3>Sugar</h3><p>Thirsty, tired or passing urine often? Get it checked, and bring your readings if you have them.</p><a class="btn light" href="#book" data-reason="Sugar (diabetes)">Book for this</a></div></article>
-    <article><img src="photos/bp.webp" alt="" width="1300" height="1005" loading="lazy"><button type="button" aria-expanded="false">Blood pressure</button><div><p lang="pa">ਬਲੱਡ ਪ੍ਰੈਸ਼ਰ</p><h3>Blood pressure</h3><p>High BP often has no signs at all. A quick check tells you where you stand.</p><a class="btn light" href="#book" data-reason="Blood pressure">Book for this</a></div></article>
-    <article><img src="photos/fever.webp" alt="" width="1300" height="867" loading="lazy"><button type="button" aria-expanded="false">Fever</button><div><p lang="pa">ਬੁਖ਼ਾਰ</p><h3>Fever and infections</h3><p>Fever, weakness, acidity or a urine infection. Don’t keep guessing with medicines at home.</p><a class="btn light" href="#book" data-reason="Fever or infection">Book for this</a></div></article>
-    <article><img src="photos/food.webp" alt="" width="1300" height="975" loading="lazy"><button type="button" aria-expanded="false">Food and stress</button><div><p lang="pa">ਖਾਣ-ਪੀਣ</p><h3>Food and stress</h3><p>Small changes you can keep up at home, for weight, cholesterol, thyroid and stress.</p><a class="btn light" href="#book" data-reason="Food, stress and habits">Book for this</a></div></article>
-    <article><img src="photos/parent.webp" alt="" width="1500" height="844" loading="lazy"><button type="button" aria-expanded="false">Care for parents</button><div><p lang="pa">ਬਜ਼ੁਰਗਾਂ ਦੀ ਦੇਖਭਾਲ</p><h3>Care for parents</h3><p>Regular checks for older family members, with their medicines and reports looked at together.</p><a class="btn light" href="#book" data-reason="Care for a parent">Book for this</a></div></article>
-  </div>
-</section>
-
-<section id="reading" class="reading" data-zone="1">
-  <canvas id="vessel" role="img" aria-label="Moving 3D picture of the inside of a blood vessel"></canvas>
-  <div class="ask"><h2>See what your number does inside you.</h2></div>
-  <div class="meter">
-    <div class="pick" role="group" aria-label="Type of reading"><button type="button" data-kind="sugar" aria-pressed="true">Sugar</button><button type="button" data-kind="bp" aria-pressed="false">BP</button><button type="button" data-kind="fever" aria-pressed="false">Fever</button></div>
-    <p class="num"><output id="val" for="range">95</output><span id="unit">mg/dL</span></p>
-    <div class="track"><div class="zones" id="zones" aria-hidden="true"></div><input id="range" type="range" aria-label="Your reading"></div>
-    <div class="tell" aria-live="polite"><h3 id="zname"></h3><p id="ztext"></p></div>
-  </div>
-  <p class="see" id="see"></p>
-  <p class="fine">For adults, as a general guide only. One reading is not a diagnosis, and targets can differ if you are pregnant or already on treatment. The 3D picture is an illustration, not a scan.</p>
-</section>
-
-<section id="doctor" class="doctor" aria-labelledby="doc-h">
-  <figure><img src="photos/doctor.webp" alt="Dr. Bhavna Arora at her desk" width="720" height="840" loading="lazy"></figure>
-  <div><p lang="pa">ਡਾ. ਭਾਵਨਾ ਅਰੋੜਾ</p><h2 id="doc-h">Friendly, humble, clear.</h2><p class="lead">That is how patients describe Dr. Bhavna Arora in their Google reviews. Her clinic has been open in Ranjit Avenue since July 2013.</p>
-  <dl><div><dt>Qualification</dt><dd>MD Medicine (Alt.)<small>From her clinic board. To be confirmed.</small></dd></div><div><dt>Experience</dt><dd>20 years<small>From her card. To be confirmed.</small></dd></div><div><dt>Registration</dt><dd>To be added<small>The doctor will provide this.</small></dd></div></dl></div>
-</section>
-
-<section id="clinic" class="clinic" aria-labelledby="cl-h">
-  <div class="hold"><div class="track-x" id="track">
-    <div class="intro"><h2 id="cl-h">A clinic that doesn’t feel like one.</h2><p>Velvet chairs, soft light and a garden to wait in.</p></div>
-    <div class="reel" tabindex="0" role="region" aria-label="Photos of the clinic">
-    <figure><img src="photos/c-waiting.webp" alt="Waiting area with green chairs, a glass table and flowers" width="1000" height="1280" loading="lazy"><figcaption>Waiting area</figcaption></figure>
-    <figure><img src="photos/c-garden.webp" alt="Green garden with flowers and wall lights" width="1000" height="1280" loading="lazy"><figcaption>The garden</figcaption></figure>
-    <figure><img src="photos/c-lounge.webp" alt="Bright seating with green velvet chairs" width="1000" height="1280" loading="lazy"><figcaption>More seating</figcaption></figure>
-    <figure><img src="photos/c-desk.webp" alt="The doctor’s desk with chairs for patients" width="1000" height="1280" loading="lazy"><figcaption>The doctor’s desk</figcaption></figure>
-    <figure><img src="photos/c-room.webp" alt="Room with an examination couch and soft wall lights" width="1000" height="1280" loading="lazy"><figcaption>Examination room</figcaption></figure>
-    </div></div></div>
-</section>
-
-<section id="patients" class="patients">
-  <div class="phead"><p class="score">4.9</p><div><h2>From 329 Google reviews</h2><button class="stop" type="button" aria-pressed="false">Pause</button></div></div>
-  <div class="film"><div class="lane" id="l1"></div><div class="lane back" id="l2"></div></div>
-  <p class="fine">Tiles with a number show how many reviews mention it. The others are short summaries of real reviews. <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Dr.%20Bhavna%20Arora%20E577%20Ranjit%20Avenue%20Amritsar">Read all reviews on Google</a></p>
-</section>
-
-<section id="videos" class="videos" aria-labelledby="vid-h">
-  <div class="stage" id="stage"><button type="button" class="play" aria-label="Play video: Heart health"><img src="photos/v-PA2eySxZo9s.webp" alt="" width="576" height="1024" loading="lazy"><i aria-hidden="true"></i><b>Heart health</b></button></div>
-  <div class="side"><h2 id="vid-h">Learn from Dr. Arora</h2><p class="lead">Short health videos from her YouTube channel. Pick one and watch it here.</p>
-    <div class="covers" id="covers">
-      <button type="button" data-v="PA2eySxZo9s" aria-pressed="true"><img src="photos/v-PA2eySxZo9s.webp" alt="" width="576" height="1024" loading="lazy"><span>Heart health<small>0:40</small></span></button>
-      <button type="button" data-v="l6ZKlEb7VIs" aria-pressed="false"><img src="photos/v-l6ZKlEb7VIs.webp" alt="" width="576" height="1024" loading="lazy"><span>Dengue and viral fever<small>1:48</small></span></button>
-      <button type="button" data-v="ap6j4VcwZG4" aria-pressed="false"><img src="photos/v-ap6j4VcwZG4.webp" alt="" width="576" height="1024" loading="lazy"><span>BP and diet<small>0:45</small></span></button>
-      <button type="button" data-v="h4YNMRf9PBE" aria-pressed="false"><img src="photos/v-h4YNMRf9PBE.webp" alt="" width="576" height="1024" loading="lazy"><span>Fatty liver<small>0:46</small></span></button>
-      <button type="button" data-v="TCXc2ggG_6E" aria-pressed="false"><img src="photos/v-TCXc2ggG_6E.webp" alt="" width="576" height="1024" loading="lazy"><span>Salt<small>0:35</small></span></button>
-      <button type="button" data-v="eZjq7r_4uXM" aria-pressed="false"><img src="photos/v-eZjq7r_4uXM.webp" alt="" width="576" height="1024" loading="lazy"><span>Stress<small>0:28</small></span></button>
-    </div>
-    <a class="more" target="_blank" rel="noopener" href="https://www.youtube.com/@dr.bhavnaaroraranjitavenue7729">See all videos on YouTube</a></div>
-</section>
-
-<section id="book" class="book" aria-labelledby="book-h">
-  <img class="side-pic" src="photos/c-waiting.webp" alt="The clinic’s waiting area" width="1000" height="1280" loading="lazy">
-  <form id="form"><p lang="pa">ਜੀ ਆਇਆਂ ਨੂੰ</p><h2 id="book-h">Book a visit</h2>
-    <label>Your name<input name="name" autocomplete="name" required maxlength="80"></label>
-    <label>Reason for visit<select name="reason"><option>General check-up</option><option>Sugar (diabetes)</option><option>Blood pressure</option><option>Fever or infection</option><option>Food, stress and habits</option><option>Care for a parent</option><option>Something else</option></select></label>
-    <label>Preferred day<input name="day" type="date" required></label>
-    <button class="btn big">Continue to WhatsApp</button><div id="sent" role="status"></div></form>
-</section>
-
-<section id="visit" class="visit" aria-labelledby="visit-h">
-  <h2 id="visit-h">Come and see us</h2>
-  <div class="go">
-    <div><h3>Hours</h3><p class="l">10 am to 1 pm<br>4 pm to 7 pm</p><p>From the clinic board. Days and timings to be confirmed.</p></div>
-    <div><h3>Address</h3><p class="l">E‑577, E‑Block,<br>Ranjit Avenue</p><p>Gumtala Sub Urban, Amritsar 143001</p><a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=31.660099,74.861418">Get directions</a></div>
-    <div><h3>Phone</h3><p class="l">85588 77874</p><a data-contact="tel">Call the clinic</a></div>
-  </div>
-  <p class="sos"><b>Emergency?</b> For chest pain, trouble breathing, fainting or sudden weakness on one side, call 108 or go to the nearest hospital.</p>
-</section>
-</main>
-<footer><p class="name" aria-hidden="true">Dr. Bhavna Arora</p><p>This is a sample website. Clinic details come from public listings and still need the doctor’s approval. Health information here is general and does not replace seeing a doctor. Clinic photos: her Google listing. Photo and videos of the doctor: her YouTube channel. Other photos: Unsplash. The people in them are not her patients. 3D pictures are illustrations.</p></footer>
-<div class="dock away"><a data-contact="tel">Call</a><a data-contact="wa">WhatsApp</a><a class="on" href="#book">Book a visit</a></div>
-<div id="toast" role="status"></div>
-<script src="vessel.js"></script>
-<script src="app.js"></script>
-</body>
-</html>
+const $=i=>document.getElementById(i);r.innerHTML=P.map(p=>`<button aria-label="${p[1]}"><img src="photos/p-${p[0]}.webp" alt="" draggable="false"></button>`).join('');$('bk').innerHTML='<a class="btn" href="#">Book for this</a>';
+let cur=0;const B=[...r.children],m=matchMedia('(max-width:760px)');function go(i){cur=Math.max(0,Math.min(4,i));const W=m.matches?[0,46,22,12,8]:[0,170,100,64,44];B.forEach((b,k)=>{b.setAttribute('aria-pressed',k==cur);b.style.setProperty('--w',W[Math.abs(k-cur)]+'px')});$('t').innerHTML=`<h3>${P[cur][1]} <span lang="pa">${P[cur][2]}</span></h3><p>${P[cur][3]}</p>`;$('a').disabled=cur==0;$('z').disabled=cur==4}
+B.forEach((b,i)=>b.onclick=()=>go(i));$('a').onclick=()=>go(cur-1);$('z').onclick=()=>go(cur+1);m.onchange=()=>go(cur);
+let x0;r.addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});r.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>40)go(cur+(d<0?1:-1))});go(0);
+</script><script>{
+const b=document.createElement('button');$('z').before(b);let on=!matchMedia('(prefers-reduced-motion:reduce)').matches;
+const draw=()=>{r.classList.toggle('run',on);b.setAttribute('aria-label',on?'Pause the photos':'Play the photos');b.innerHTML=on?'<svg viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></svg>':'<svg viewBox="0 0 24 24"><path d="M8 5.500v13l10-6.500z"/></svg>';t.setAttribute('aria-live',on?'off':'polite')};
+const t=$('t'),stop=()=>{on=false;draw()};b.onclick=()=>{on=!on;draw()};
+for(const e of [$('a'),$('z')])e.addEventListener('click',stop);r.addEventListener('click',stop);r.addEventListener('touchstart',stop,{passive:true});
+const hold=v=>()=>r.classList.toggle('hold',v),c=$('care');c.addEventListener('pointerenter',e=>e.pointerType=='mouse'&&hold(true)());c.addEventListener('pointerleave',hold(false));c.addEventListener('focusin',e=>e.target.matches(':focus-visible')&&hold(true)());c.addEventListener('focusout',hold(false));
+r.addEventListener('animationend',e=>{if(e.animationName=='bar'&&on)go((cur+1)%5)});draw();r.classList.add('off');new IntersectionObserver(e=>r.classList.toggle('off',!e[0].isIntersecting),{threshold:.6}).observe(r);
+c.addEventListener('click',e=>{if(!e.target.closest('.btn'))e.stopPropagation()});
+document.addEventListener('click',e=>{const a=e.target.closest('nav a');if(a&&a.textContent.trim()=='Problems'){e.preventDefault();e.stopImmediatePropagation();c.scrollIntoView()}},true);
+}</script><script src="vessel.js"></script><script src="reading.js"></script><script>{const c=document.querySelector('#doctor .id');if(matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches){const s=document.querySelector('#doctor');s.onpointermove=e=>{c.style.setProperty('--x',e.clientX/innerWidth*2-1);c.style.setProperty('--y',(e.clientY-s.getBoundingClientRect().top)/s.offsetHeight*2-1)};s.onpointerleave=()=>{c.style.setProperty('--x',0);c.style.setProperty('--y',0)}}
+const w=document.querySelector('#doctor .sw');w.style.animationPlayState='paused';new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){w.style.animationPlayState='running';o.disconnect()}},{threshold:.3}).observe(w)}document.addEventListener('click',e=>{const a=e.target.closest('nav a');const g=a&&{Doctor:'doctor',Reviews:'reviews','Visit us':'visit'}[a.textContent.trim()];if(g){e.preventDefault();e.stopImmediatePropagation();document.getElementById(g).scrollIntoView()}},true);</script><script>{const s=document.getElementById('reviews'),b=s.querySelector('.rv-ct'),f=s.querySelector('.rv-film');s.addEventListener('click',e=>e.stopPropagation());b.onclick=()=>{const o=f.classList.toggle('rv-off');b.setAttribute('aria-pressed',o);b.textContent=o?'Play':'Pause'}}</script><script>{const V=[['PA2eySxZo9s', 'Heart health'], ['l6ZKlEb7VIs', 'Dengue and viral fever'], ['ap6j4VcwZG4', 'BP and diet'], ['h4YNMRf9PBE', 'Fatty liver'], ['TCXc2ggG_6E', 'Salt'], ['eZjq7r_4uXM', 'Stress']];let stopped=null;
+const stop=()=>{if(stopped){stopped();stopped=null}};
+const play=(box,k)=>{stop();const[v,name]=V[k],f=document.createElement('iframe');f.title=name;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';f.src='https://www.youtube-nocookie.com/embed/'+v+'?autoplay=1&playsinline=1&rel=0';
+const no=()=>{if(!box.contains(f))return;const d=document.createElement('div');d.className='vd-no';d.innerHTML='<span>This preview page cannot play YouTube. On the real website the video plays right here.</span><a target="_blank" rel="noopener" href="https://www.youtube.com/shorts/'+v+'">Watch on YouTube</a>';f.replaceWith(d)};
+const c=e=>{if(/frame-src|child-src|default-src/.test(e.effectiveDirective)){no();removeEventListener('securitypolicyviolation',c)}};document.addEventListener('securitypolicyviolation',c,{once:true});
+const old=[...box.childNodes];box.replaceChildren(f);box.classList.add('vd-on');stopped=()=>{box.replaceChildren(...old);box.classList.remove('vd-on')}};
+const F=document.querySelector('.vd-flow'),C=[...F.children],N=C.length;let i=1,x=null,mv=0;
+const show=()=>C.forEach((c,k)=>{let o=(k-i+N)%N;if(o>N/2)o-=N;const a=Math.abs(o);c.style.setProperty('--vdo',o);c.style.setProperty('--vda',a);c.style.setProperty('--vds',Math.sign(o));c.style.zIndex=9-a;c.style.opacity=a>2?0:1;c.style.pointerEvents=a>2?'none':'';c.classList.toggle('vd-cur',!o);const b=c.querySelector('.vd-b');if(b){b.tabIndex=o?-1:0;b.setAttribute('aria-hidden',!!o)}});
+const go=d=>{stop();i=(i+d+N)%N;show()};document.getElementById('vd-n').onclick=()=>go(1);document.getElementById('vd-p').onclick=()=>go(-1);
+C.forEach((c,k)=>c.addEventListener('click',()=>{if(mv>40)return;if(k===i){if(!c.classList.contains('vd-on'))play(c,k)}else{stop();i=k;show()}}));
+F.addEventListener('pointerdown',e=>{x=e.clientX;mv=0});addEventListener('pointerup',e=>{if(x===null)return;const d=e.clientX-x;x=null;mv=Math.abs(d);if(mv>40)go(d<0?1:-1);setTimeout(()=>mv=0,60)});show();}document.getElementById('videos').addEventListener('click',e=>e.stopPropagation())</script><script>{const P=['Sugar','Blood pressure','Fever','Food and stress','Care for a parent','Something else'],T=['Morning','Evening'],TT=['10 am to 1 pm','4 pm to 7 pm'];
+const D=[...Array(7)].map((_,i)=>{const d=new Date();d.setDate(d.getDate()+i+1);return d}),df=(d,o)=>d.toLocaleDateString('en-GB',o),dl=d=>df(d,{weekday:'long',day:'numeric',month:'long'});
+const s={n:'',p:null,d:null,t:null},$=q=>document.querySelector(q);
+const msg=()=>'Hello Doctor, I would like to book a visit.\nName: '+(s.n||'…')+'\nFor: '+(s.p??'…')+'\nDay: '+(s.d==null?'…':dl(D[s.d]))+'\nTime: '+(s.t==null?'…':T[s.t]);
+const sent=()=>$('.bk-say').textContent='Sample only. Nothing was sent.';
+const pick=(box,set)=>box.addEventListener('click',e=>{const b=e.target.closest('.bk-ch');if(!b)return;box.querySelectorAll('.bk-ch').forEach(x=>x.setAttribute('aria-pressed',x===b));set(+b.dataset.i);const er=$('.bk-err');if(er)er.textContent=''});
+const ch=(h,i,c='')=>`<button type="button" class="bk-ch ${c}" data-i="${i}" aria-pressed="false">${h}</button>`;
+const miss=()=>!s.p?'Please choose a reason.':s.d==null?'Please choose a day.':s.t==null?'Please choose morning or evening.':!s.n?'Please write your name.':'';
+let k=0,first=true;const box=$('#bk-box'),H=['What is the visit for?','Which day suits you?','Morning or evening?','What is your name?'];
+const draw=()=>{document.querySelectorAll('.bk-bar i').forEach((x,j)=>x.classList.toggle('on',j<=k));$('#bk-n').textContent=k<4?`Question ${k+1} of 4`+(k&&s.p?`: ${s.p}`:""):'Ready to send';$('.bk-back').hidden=!k;
+const g=k==0?P.map((x,i)=>ch(x,i)):k==1?D.slice(0,6).map((d,i)=>ch((i?df(d,{weekday:'long'}):'Tomorrow')+`<small>${df(d,{day:'numeric',month:'long'})}</small>`,i)):k==2?T.map((x,i)=>ch(x+`<small>${TT[i]}, to be confirmed</small>`,i)):0;
+box.innerHTML='<div class="bk-st"><h3 tabindex="-1">'+(H[k]||'Your message is ready.')+'</h3>'+(g?`<div class="bk-g ${k==2?'two':''}">${g.join('')}</div>`:k==3?'<form class="bk-row"><input class="bk-in" aria-label="Your name" autocomplete="name" maxlength="60" placeholder="Your name" required><button class="bk-go">Next</button></form>':'<div class="bk-msg"></div><div><button class="bk-go" id="bk-send"><svg viewBox="0 0 24 24" width="22" stroke-width="2" aria-hidden="true"><path d="M4 20l1.300-4A8 8 0 1 1 8.300 19z"/><path d="M9 9.500c.3 2.800 2.700 5.200 5.500 5.500"/></svg> Send on WhatsApp</button></div><p class="bk-say" role="status"></p>')+'</div>';
+if(g){const c=[P.indexOf(s.p),s.d,s.t][k];const b=box.querySelectorAll('.bk-ch')[c??-1];if(b)b.setAttribute('aria-pressed',true);pick(box.querySelector('.bk-g'),i=>{if(k==0)s.p=P[i];if(k==1)s.d=i;if(k==2)s.t=i;setTimeout(()=>{k++;draw()},260)})}
+if(k==3){const i=$('.bk-in');i.value=s.n;$('form').onsubmit=e=>{e.preventDefault();s.n=i.value.trim();if(s.n){k++;draw()}}}
+if(k==4){$('.bk-msg').textContent=msg();$('#bk-send').onclick=sent}
+if(!first)box.querySelector('h3').focus({preventScroll:true});first=false};
+$('.bk-back').onclick=()=>{k--;draw()};draw();window.bookFor=i=>{if(i>=0){s.p=P[i];k=1}else if(k>3)k=0;draw()};}document.getElementById('book').addEventListener('click',e=>e.stopPropagation())</script><script>document.addEventListener('click',e=>{const a=e.target.closest('a,button');if(!a||a.closest('#book')||!/^Book\b/.test(a.textContent.trim()))return;e.preventDefault();e.stopImmediatePropagation();
+let i=-1;if(a.closest('#care'))i=[...document.querySelectorAll('#r>button')].findIndex(b=>b.getAttribute('aria-pressed')=='true');
+const q=a.closest('#read');if(q){const b=q.querySelector('button[aria-pressed=true],button[aria-selected=true]');i=b?['Sugar','BP','Fever'].indexOf(b.textContent.trim()):-1}
+bookFor(i);document.getElementById('book').scrollIntoView()},true)</script><script>{document.getElementById('vs-call').onclick=()=>document.querySelector('#visit .vs-say').textContent='Sample only. Nobody was called.';if(matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches)addEventListener('pointermove',e=>{const p=document.querySelector('.vs-pl').style;p.setProperty('--mx',(e.clientX/innerWidth*2-1).toFixed(2));p.setProperty('--my',(e.clientY/innerHeight*2-1).toFixed(2))});}{const s=document.getElementById('visit');s.addEventListener('click',e=>e.stopPropagation());new IntersectionObserver((x,o)=>{if(x[0].isIntersecting){s.classList.add('vs-in');o.disconnect()}},{threshold:.35}).observe(s)}</script><script src="menu.js"></script><script>document.getElementById("top").prepend(document.querySelector(".sample"))</script><script src="buttons.js"></script><script>{const m=document.querySelector('main');if(matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches)addEventListener('pointermove',e=>{m.style.setProperty('--x',(e.clientX/innerWidth*2-1).toFixed(3));m.style.setProperty('--y',(e.clientY/innerHeight*2-1).toFixed(3))})}</script><script src="rating.js"></script><script>{const D=document,nb=D.querySelector('.nb2'),sh=D.getElementById('nb-sh'),mo=D.querySelector('.nb-more');
+const open=o=>{nb.classList.toggle('open',o);mo.setAttribute('aria-expanded',o);sh.inert=!o};
+addEventListener('click',e=>{const m=e.target.closest('.nb-more');if(m){e.stopImmediatePropagation();return open(!nb.classList.contains('open'))}
+const g=e.target.closest('[data-go]');if(!g){if(!e.target.closest('.nb2'))open(false);if(e.target.closest('.ft a'))e.stopImmediatePropagation();return}
+e.preventDefault();e.stopImmediatePropagation();open(false);const k=g.dataset.go;if(k=='book')bookFor(-1);D.getElementById(k).scrollIntoView()},true);
+addEventListener('keydown',e=>{if(e.key=='Escape'&&nb.classList.contains('open')){open(false);mo.focus()}});
+const S=['care','read','doctor','reviews','videos','book','visit'].map(i=>D.getElementById(i)),row=D.querySelector('.nb-s');let cur;
+(o=>S.forEach(s=>o.observe(s)))(new IntersectionObserver(x=>{x.forEach(y=>{if(y.isIntersecting)cur=y.target.id;else if(cur==y.target.id)cur=''});D.querySelectorAll('.nb [data-go]').forEach(b=>{const o=b.dataset.go==cur;b.classList.toggle('on',o);if(o)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current');if(o&&b.parentNode==row)row.scrollTo({left:b.offsetLeft-90,behavior:'smooth'})})},{rootMargin:'-50% 0px -49% 0px'}));
+}</script></body></html>

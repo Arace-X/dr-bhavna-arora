@@ -1,0 +1,1 @@
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.querySelectorAll('.r2 .n,.r3 .n').forEach(n=>{const t0=performance.now(),d=1600;n.style.fontVariantNumeric='tabular-nums';(function f(t){const p=Math.min(1,Math.max(0,(t-t0)/d));n.textContent=Math.round(329*(1-(1-p)**3));p<1&&requestAnimationFrame(f)})(t0)});

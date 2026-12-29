@@ -93,7 +93,7 @@ void main(){
     const w = canvas.clientWidth, hh = canvas.clientHeight; if (!w || !ready) return;
     const k = q * Math.min(devicePixelRatio || 1, 1.5, 1150 / Math.max(w, hh)), W = Math.round(w * k), H = Math.round(hh * k);
     if (canvas.width !== W || canvas.height !== H) { canvas.width = W; canvas.height = H; gl.viewport(0, 0, W, H); }
-    gl.uniform2f(U.R, W, H); gl.uniform2f(U.M, mx, my); gl.uniform1f(U.T, time); gl.uniform1f(U.ill, ill); gl.uniform1f(U.S, scene); gl.uniform1f(U.shift, w > 900 ? 0.32 : 0); gl.uniform1f(U.flow, flow); gl.uniform1f(U.beat, beat);
+    gl.uniform2f(U.R, W, H); gl.uniform2f(U.M, mx, my); gl.uniform1f(U.T, time); gl.uniform1f(U.ill, ill); gl.uniform1f(U.S, scene); gl.uniform1f(U.shift, w > 900 ? +(canvas.dataset.shift || 0) : 0); gl.uniform1f(U.flow, flow); gl.uniform1f(U.beat, beat);
     gl.drawArrays(gl.TRIANGLES, 0, 3);
   };
   const tick = (now) => {
