@@ -30,23 +30,33 @@
   panels.forEach((p) => p.querySelector("button").addEventListener("click", () => panels.forEach((q) => { const on = q === p; q.classList.toggle("on", on); q.querySelector("button").setAttribute("aria-expanded", on); })));
 
   /* scroll: words light up, photos drift, the clinic slides sideways */
-  const say = $("#say"), hero = $(".hero"), fig = $(".doctor figure"), clinic = $(".clinic"), reel = $("#reel");
+  const say = $("#say"), hero = $(".hero"), fig = $(".doctor figure"), clinic = $(".clinic"), track = $("#track");
   [...say.childNodes].forEach((n) => { if (n.nodeType === 3) n.replaceWith(...n.textContent.split(/(\s+)/).filter(Boolean).map((t) => { if (!t.trim()) return t; const e = document.createElement("span"); e.className = "w"; e.textContent = t; return e; })); else n.classList.add("w"); });
   const words = $$("#say .w"); let slide = 0;
   function measure() {
     const pin = innerWidth > 800 && innerHeight >= 560 && !calm; document.documentElement.classList.toggle("still", innerWidth > 800 && !pin);
-    slide = pin ? Math.max(0, reel.scrollWidth - clinic.clientWidth) : 0; clinic.style.height = slide ? slide + innerHeight + "px" : ""; if (!slide) reel.style.transform = ""; paint();
+    slide = pin ? Math.max(0, track.scrollWidth - clinic.clientWidth) : 0; clinic.style.height = slide ? slide + innerHeight + "px" : ""; if (!slide) track.style.transform = ""; paint();
   }
   function paint() {
     if (calm) return; const H = innerHeight;
     hero.style.setProperty("--p", clamp(scrollY / H, 0, 1).toFixed(3));
     const s = say.getBoundingClientRect(); if (s.top < H && s.bottom > 0) { const p = clamp((H * .82 - s.top) / (s.height + H * .3), 0, 1) * (words.length + 4); words.forEach((w, i) => w.style.setProperty("--o", clamp((p - i) / 4, 0, 1).toFixed(2))); }
     const f = fig.getBoundingClientRect(); if (f.top < H && f.bottom > 0) fig.style.setProperty("--p", clamp((H - f.top) / (H + f.height), 0, 1).toFixed(3));
-    if (slide) reel.style.transform = `translate3d(${-clamp(-clinic.getBoundingClientRect().top, 0, slide)}px,0,0)`;
+    if (slide) track.style.transform = `translate3d(${-clamp(-clinic.getBoundingClientRect().top, 0, slide)}px,0,0)`;
   }
   let waiting; const ask = () => { if (!waiting) waiting = requestAnimationFrame(() => { waiting = 0; paint(); }); };
   addEventListener("scroll", ask, { passive: true }); addEventListener("resize", measure); addEventListener("load", measure); measure(); if (document.fonts) document.fonts.ready.then(measure);
-  reel.addEventListener("focusin", () => { reel.scrollLeft = innerWidth > 800 ? 0 : reel.scrollLeft; });
+
+  /* video player: YouTube loads only after a tap */
+  const stage = $("#stage"), covers = $$("#covers button"), big = stage.innerHTML;
+  function cue(b, play) {
+    const v = b.dataset.v, name = b.querySelector("span").firstChild.textContent;
+    covers.forEach((c) => c.setAttribute("aria-pressed", c === b));
+    if (play) { const f = document.createElement("iframe"); f.src = `https://www.youtube-nocookie.com/embed/${v}?autoplay=1&playsinline=1&rel=0`; f.title = name; f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen"; f.allowFullscreen = true; f.referrerPolicy = "strict-origin-when-cross-origin"; stage.replaceChildren(f); return; }
+    stage.innerHTML = big; const p = stage.querySelector(".play"); p.querySelector("img").src = b.querySelector("img").src; p.querySelector("b").textContent = name; p.setAttribute("aria-label", "Play video: " + name); p.onclick = () => cue(b, true);
+  }
+  covers.forEach((b) => (b.onclick = () => { cue(b, true); const r = stage.getBoundingClientRect(); if (r.top < 60 || r.bottom > innerHeight) stage.scrollIntoView({ block: "center", behavior: calm ? "auto" : "smooth" }); }));
+  cue(covers[0], false);
   $$("[data-reason]").forEach((a) => a.addEventListener("click", () => ($("#form").reason.value = a.dataset.reason)));
 
   /* reading guide: [from, zone, name, text] */
